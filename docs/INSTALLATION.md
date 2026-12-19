@@ -2,9 +2,30 @@
 
 Polis follows the portable [Agent Skills](https://agentskills.io/specification) format. Every skill is a self-contained folder with a `SKILL.md` file (plus optional `references/`, `scripts/`, `assets/`, and `agents/openai.yaml`), so the same tree installs cleanly across Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub Copilot, Antigravity, Kiro, Windsurf, Cline, and OpenCode.
 
-## 1. Install in One Command (`npx`)
+## 1. Automatic One-Step Install (Skills + `AGENTS.md`)
 
-Run this in your project folder to auto-detect your coding agent(s) and install the `polis` master router plus all 29 skills:
+Run this in your campaign folder to install all 30 skills **and** idempotently append the Polis router boot line to `AGENTS.md` (plus `CLAUDE.md` / `GEMINI.md` if present):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/r1lyyyy/polis/main/scripts/install.sh | bash
+```
+
+Install once globally across all future folders (`-g` + global agent instruction files):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/r1lyyyy/polis/main/scripts/install.sh | bash -s -- --global
+```
+
+Or paste this directly to your AI agent (Claude Code, Codex, Cursor, Antigravity, Gemini CLI) so it performs both steps automatically:
+
+```text
+Run `npx skills add r1lyyyy/polis -y` in this project. Then add the line below to the instruction file you read (CLAUDE.md if you are Claude Code and the project has one, GEMINI.md if you are Gemini CLI, otherwise AGENTS.md; skip if already present):
+For any political or geopolitical roleplaying simulation task—including starting a new campaign, resuming a save, advancing days, running commands, querying world state, negotiating, campaigning, or using sandbox cheats—load the `polis` skill first and follow the skills it points to.
+```
+
+## 2. Skills-Only Install (`npx`)
+
+Run this if you prefer to manage `AGENTS.md` yourself:
 
 ```bash
 npx skills add r1lyyyy/polis -y
@@ -18,7 +39,7 @@ npx skills add r1lyyyy/polis --skill media-information
 npx skills add r1lyyyy/polis -a cursor
 ```
 
-## 2. Manual Copy (No Node.js Required)
+## 3. Manual Copy (No Node.js Required)
 
 Because every skill name is globally unique (`polis` + 29 specialized skills), flattening them into a single skills folder is safe.
 

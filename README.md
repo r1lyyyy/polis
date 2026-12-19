@@ -32,21 +32,31 @@ Polis adapts the portable [Agent Skills](https://agentskills.io/specification) a
 
 ## Quick Start
 
-Install the `polis` router and all 29 skills in one command (works across Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Copilot, and [other supported agents](docs/COMPATIBILITY.md)):
+Install the `polis` router, all 29 skills, **and** automatically add the auto-start boot line to `AGENTS.md` (plus `CLAUDE.md` / `GEMINI.md` if present) in one command:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/r1lyyyy/polis/main/scripts/install.sh | bash
+```
+
+<details>
+<summary>Or paste this prompt to your AI agent to do both automatically</summary>
+
+```text
+Run `npx skills add r1lyyyy/polis -y` in this project. Then add the line below to the instruction file you read (CLAUDE.md if you are Claude Code and the project has one, GEMINI.md if you are Gemini CLI, otherwise AGENTS.md; skip if already present):
+For any political or geopolitical roleplaying simulation task—including starting a new campaign, resuming a save, advancing days, running commands, querying world state, negotiating, campaigning, or using sandbox cheats—load the `polis` skill first and follow the skills it points to.
+```
+
+Then start a new chat.
+
+</details>
+
+Or install just the skills via `npx` (works across Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Copilot, and [other supported agents](docs/COMPATIBILITY.md)):
 
 ```bash
 npx skills add r1lyyyy/polis -y
 ```
 
-Or install manually without Node.js (see [`docs/INSTALLATION.md`](docs/INSTALLATION.md) for per-agent paths, Claude Code plugin bundles, and chat-only play):
-
-```bash
-git clone https://github.com/r1lyyyy/polis.git && cd polis
-mkdir -p .agents/skills && cp -R polis .agents/skills/
-find skills -name SKILL.md -type f -exec dirname {} \; | xargs -I{} cp -R {} .agents/skills/
-```
-
-Add the router boot line to `AGENTS.md` (already provided in [`AGENTS.md`](AGENTS.md); use `CLAUDE.md` for Claude Code or `GEMINI.md` for Gemini CLI):
+Then add the router boot line to `AGENTS.md` (already included in this repo's [`AGENTS.md`](AGENTS.md); use `CLAUDE.md` for Claude Code or `GEMINI.md` for Gemini CLI; see [`docs/INSTALLATION.md`](docs/INSTALLATION.md) for global `-g` installs, manual copy without Node.js, and chat-only play):
 
 ```text
 For any political or geopolitical roleplaying simulation task—including starting a new campaign, resuming a save, advancing days, running commands, querying world state, negotiating, campaigning, or using sandbox cheats—load the `polis` skill first and follow the skills it points to.
