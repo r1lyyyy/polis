@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "char_sara_cordeiro",
+  "name": "Sara Cordeiro",
+  "is_player": false,
+  "alive": true,
+  "birth_date": "1972-07-04",
+  "death_date": null,
+  "nationality": "Montalvan",
+  "current_location": {
+    "country_id": "MONTALVO",
+    "city": "Alta Sierra"
+  },
+  "role": {
+    "category": "activist",
+    "title": "Alta Sierra Provincial Militia Coordinator",
+    "institution_id": "org_sierra_front",
+    "party_id": null,
+    "clearance_level": "party_internal"
+  },
+  "ideology": {
+    "summary": "Regional autonomist commander",
+    "economic_axis": -20,
+    "institutional_axis": -45
+  },
+  "personality": {
+    "traits": [
+      "pragmatic",
+      "stubborn",
+      "detail-oriented"
+    ],
+    "ambitions": [
+      "protect local livelihoods",
+      "build lasting credibility"
+    ],
+    "strengths": [
+      "budget literacy",
+      "calm under questioning"
+    ],
+    "weaknesses": [
+      "impatient with party committees"
+    ]
+  },
+  "voice_profile": {
+    "register": "plainspoken",
+    "cadence": "short practical sentences",
+    "verbal_habits": [
+      "cites concrete costs before slogans"
+    ]
+  },
+  "reputation": {
+    "public_recognition": 68,
+    "credibility": 64,
+    "integrity_perception": 66
+  },
+  "finances": {
+    "currency": "MVP",
+    "liquid_assets": 24000,
+    "annual_income": 46000,
+    "debts": 8000
+  },
+  "personal_circumstances": {
+    "family": [
+      "sister in regional transit"
+    ],
+    "obligations": [
+      "monthly mortgage"
+    ],
+    "stress_load": 38
+  },
+  "memory_log": []
+}

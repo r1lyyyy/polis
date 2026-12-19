@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Polis Emblem">
+  <rect width="64" height="64" rx="12" fill="#132238"/>
+  <path d="M12 44 A20 20 0 0 1 52 44" fill="none" stroke="#C79A3B" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M18 44 A14 14 0 0 1 46 44" fill="none" stroke="#1C5D4A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M24.5 44 A7.5 7.5 0 0 1 39.5 44" fill="none" stroke="#EEF1F5" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="44" r="3.2" fill="#C79A3B"/>
+  <line x1="10" y1="50" x2="54" y2="50" stroke="#EEF1F5" stroke-opacity="0.35" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "party_spd",
+  "name": "Social Democratic Party of Germany",
+  "actor_type": "political_party",
+  "country_id": "DEU_WEIMAR",
+  "leader_id": "char_hermann_muller",
+  "institutional_character": "Largest pro-republican parliamentary party",
+  "short_term_objectives": [
+    "Protect unemployment insurance rates for industrial workers"
+  ],
+  "long_term_strategy": "Sustain the Grand Coalition and Weimar parliamentarism",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_party_spd_1",
+      "goal": "Protect unemployment insurance rates for industrial workers",
+      "status": "active",
+      "started_date": "1929-10-29",
+      "next_review_date": "1929-11-15"
+    }
+  ]
+}

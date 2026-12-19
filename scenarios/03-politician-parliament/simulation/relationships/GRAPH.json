@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "from": "char_player",
+      "to": "char_claire_whitaker",
+      "trust": 12,
+      "warmth": 18,
+      "leverage": 10
+    }
+  ]
+}

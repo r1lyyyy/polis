@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "campaign_id": "01-citizen-democracy",
+  "campaign_name": "Manchester Commuter Rail Ballot",
+  "scenario_type": "contemporary",
+  "start_date": "2025-06-01",
+  "current_date": "2025-06-01",
+  "tick_day": 0,
+  "paused": false,
+  "time_speed": "daily",
+  "player_character_id": "char_player",
+  "focus_country_id": "UK",
+  "countries": {
+    "UK": {
+      "id": "UK",
+      "name": "United Kingdom",
+      "regime_type": "constitutional_monarchy",
+      "head_of_state_id": "char_king_charles_iii",
+      "head_of_government_id": "char_keir_starmer",
+      "stability": 74.0,
+      "government_approval": 36.0,
+      "gdp_usd_billions": 3590.0,
+      "inflation_pct": 3.2,
+      "unemployment_pct": 4.4,
+      "debt_to_gdp_pct": 96.4,
+      "detail_file": "countries/UK.json"
+    },
+    "FRA": {
+      "id": "FRA",
+      "name": "France",
+      "regime_type": "semi_presidential_republic",
+      "head_of_state_id": "char_fra_pres",
+      "head_of_government_id": "char_fra_pm",
+      "stability": 71.0,
+      "government_approval": 34.0,
+      "gdp_usd_billions": 3130.0,
+      "inflation_pct": 2.2,
+      "unemployment_pct": 7.4,
+      "debt_to_gdp_pct": 112.0,
+      "detail_file": "countries/FRA.json"
+    }
+  },
+  "bilateral_relations": [
+    {
+      "country_a": "UK",
+      "country_b": "FRA",
+      "trust": 62,
+      "hostility": 8,
+      "status": "allied",
+      "treaties": [
+        "Lancaster House Treaties"
+      ]
+    }
+  ],
+  "active_conflicts": [],
+  "scheduled_deadlines": [
+    {
+      "id": "dl_spending_review",
+      "date": "2025-06-11",
+      "engine": "economy-finance",
+      "title": "HM Treasury Multi-Year Spending Review",
+      "country_id": "UK",
+      "interrupt_skip": true,
+      "status": "pending"
+    }
+  ],
+  "global_indicators": {
+    "oil_usd_per_barrel": 74.2,
+    "global_growth_pct": 2.9,
+    "global_tension_index": 56.0,
+    "commodity_index": 103.0,
+    "climate_anomaly_c": 1.35
+  },
+  "divergence_log": [
+    {
+      "date": "2025-06-01",
+      "summary": "Baseline UK contemporary snapshot anchored.",
+      "classification": "historical_baseline"
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "last_verified": "2026-12-19",
+  "description": "Editable, research-backed database of overused LLM vocabulary, journalism clichés, dialogue patterns, political commentary tropes, and structural prose tics.",
+  "entries": [
+    {
+      "entry": "delve into",
+      "regex": "\\bdelv(?:e|es|ed|ing)\\b",
+      "category": "ai_idiolect_vocabulary",
+      "reason": "Most statistically elevated excess verb after ChatGPT adoption across 15M+ abstracts.",
+      "source": "Kobak et al., Science Advances (2024/2025); Wikipedia:Signs of AI writing (WP:AISIGNS)",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Direct historical quote from a pre-2022 primary source"]
+    },
+    {
+      "entry": "tapestry of",
+      "regex": "\\btapestry\\b",
+      "category": "overused_metaphor",
+      "reason": "Signature AI filler metaphor for complex politics, history, or culture.",
+      "source": "Wikipedia:Signs of AI writing (WP:AISIGNS); Florida State University ChatGPT lexical analysis",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Literal woven textile or medieval historical art artifact (e.g. Bayeux Tapestry)"]
+    },
+    {
+      "entry": "stands as a testament",
+      "regex": "\\b(?:stands?|serves?|remains?) as a testament\\b|\\ba testament to\\b",
+      "category": "inflated_significance",
+      "reason": "Classic AI puffery asserting grandeur instead of providing concrete evidence.",
+      "source": "Wikipedia:Signs of AI writing (WP:AISIGNS)",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Legal last will and testament or direct verbatim speech quote"]
+    },
+    {
+      "entry": "pivotal moment",
+      "regex": "\\bpivotal (?:moment|role|shift|turning point|juncture)\\b",
+      "category": "inflated_significance",
+      "reason": "Overused LLM significance inflator applied indiscriminately to routine events.",
+      "source": "Wikipedia:Signs of AI writing (WP:AISIGNS); Liang et al., Stanford (2024)",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None in narrator voice; replace with concrete consequences"]
+    },
+    {
+      "entry": "watershed moment",
+      "regex": "\\bwatershed moment\\b",
+      "category": "inflated_significance",
+      "reason": "Flagged WP:AISIGNS puffery phrase inflating ordinary developments.",
+      "source": "Wikipedia:Signs of AI writing (WP:AISIGNS)",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Hydrological/geographical watershed or rare verbatim editorial quote"]
+    },
+    {
+      "entry": "underscores the",
+      "regex": "\\bunderscor(?:e|es|ed|ing)\\b",
+      "category": "ai_idiolect_vocabulary",
+      "reason": "Major post-2022 LLM excess verb used to pad analytical transitions.",
+      "source": "Kobak et al., Science Advances; WP:AISIGNS",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Direct quote or sparing use in formal legal briefs"]
+    },
+    {
+      "entry": "showcasing",
+      "regex": "\\bshowcas(?:e|es|ed|ing)\\b",
+      "category": "ai_idiolect_vocabulary",
+      "reason": "Heavily elevated LLM excess verb in Liang et al. and Kobak et al. studies.",
+      "source": "Liang et al., Stanford (2024); Kobak et al., Science Advances",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Literal museum/trade exhibition display"]
+    },
+    {
+      "entry": "intricate",
+      "regex": "\\bintricate(?:ly)?\\b",
+      "category": "ai_idiolect_vocabulary",
+      "reason": "High-excess LLM adjective identified in Stanford scientific writing study.",
+      "source": "Liang et al., Stanford (2024)",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Literal mechanical/architectural craftsmanship"]
+    },
+    {
+      "entry": "meticulous",
+      "regex": "\\bmeticulous(?:ly)?\\b",
+      "category": "ai_idiolect_vocabulary",
+      "reason": "Top excess adjective in both Kobak et al. and Liang et al. corpora.",
+      "source": "Kobak et al., Science Advances; Liang et al., Stanford (2024)",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Rare specific behavioral characterization"]
+    },
+    {
+      "entry": "nestled in",
+      "regex": "\\bnestled (?:in|between|amid|along)\\b",
+      "category": "generic_atmosphere",
+      "reason": "Ubiquitous AI geographic description cliché.",
+      "source": "Wikipedia:Signs of AI writing (WP:AISIGNS)",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "shifting landscape",
+      "regex": "\\b(?:shifting|complex|ever-evolving|evolving|political|media|geopolitical) landscape\\b",
+      "category": "political_commentary_cliche",
+      "reason": "Vague LLM abstraction replacing concrete institutions, voters, or borders.",
+      "source": "Wikipedia:Signs of AI writing (WP:AISIGNS); AI journalism trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Literal terrain/physical geography"]
+    },
+    {
+      "entry": "in today's fast-paced world",
+      "regex": "\\bin today'?s (?:fast-paced|rapidly evolving|interconnected|complex) world\\b",
+      "category": "clear_throat_opener",
+      "reason": "Classic RLHF throat-clearing essay opener.",
+      "source": "LLM linguistic analysis; WP:AISIGNS",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Satirical corporate PR copy explicitly mocked in-world"]
+    },
+    {
+      "entry": "it is worth noting",
+      "regex": "\\bit is (?:worth noting|important to note) that\\b",
+      "category": "clear_throat_opener",
+      "reason": "RLHF hedging filler that weakens direct factual prose.",
+      "source": "WP:AISIGNS; AI journalism stylistic analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Formal bureaucratic civil-service memo explicitly written in passive Whitehall style"]
+    },
+    {
+      "entry": "only time will tell",
+      "regex": "\\bonly time will tell\\b",
+      "category": "political_commentary_cliche",
+      "reason": "Toothless RLHF neutral-ending cliché that ducks analytical commitment.",
+      "source": "AI journalism trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Evading politician quoted verbatim in an interview"]
+    },
+    {
+      "entry": "raises questions",
+      "regex": "\\brais(?:es|ed|ing) (?:serious |urgent |new )?questions (?:about|over|regarding)\\b",
+      "category": "news_headline_cliche",
+      "reason": "Non-committal automated journalism headline formula.",
+      "source": "AI-assisted journalism cliché analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Direct parliamentary question-time phrasing ('raised a question in the House')"]
+    },
+    {
+      "entry": "sparks outrage / sparked debate",
+      "regex": "\\bspark(?:s|ed|ing) (?:outrage|debate|backlash|fierce debate|controversy|fury)\\b",
+      "category": "news_headline_cliche",
+      "reason": "Over-recycled aggregator/LLM headline verb inflating routine friction.",
+      "source": "AI-assisted journalism cliché analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None; state the actual reaction (e.g., 'union calls walkout', 'three MPs resign whip')"]
+    },
+    {
+      "entry": "amidst",
+      "regex": "\\bamid(?:st)\\b",
+      "category": "news_headline_cliche",
+      "reason": "Archaic faux-gravitas preposition heavily overused by LLMs ('amidst uncertainty').",
+      "source": "AI journalism lexical frequency analyses",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Pre-1930 historical prose style; prefer 'amid' or 'during' in modern scenarios"]
+    },
+    {
+      "entry": "sends shockwaves",
+      "regex": "\\bsend(?:s|ing)? shockwaves\\b|\\bsent shockwaves\\b",
+      "category": "news_headline_cliche",
+      "reason": "Generic melodramatic LLM headline formula.",
+      "source": "AI journalism cliché catalogs",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Literal seismic earthquake waves"]
+    },
+    {
+      "entry": "at a crossroads",
+      "regex": "\\bat a (?:critical |pivotal |historic )?crossroads\\b",
+      "category": "political_commentary_cliche",
+      "reason": "Clichéd dramatic political commentary trope.",
+      "source": "Political journalism & LLM trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Literal road intersection"]
+    },
+    {
+      "entry": "delicate balance",
+      "regex": "\\bdelicate balance\\b",
+      "category": "political_commentary_cliche",
+      "reason": "Overused LLM hedging phrase in diplomatic and political summaries.",
+      "source": "AI journalism trope analyses",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Direct diplomatic speech quote"]
+    },
+    {
+      "entry": "chessboard of geopolitics",
+      "regex": "\\b(?:grand )?chessboard\\b|\\bhigh-stakes game of\\b",
+      "category": "political_commentary_cliche",
+      "reason": "Overly dramatic LLM geopolitical metaphor.",
+      "source": "Political simulation & LLM critique catalogs",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Explicit reference to Brzezinski's 1997 book The Grand Chessboard"]
+    },
+    {
+      "entry": "fate of the nation hangs in the balance",
+      "regex": "\\bhangs in the balance\\b|\\bpowder keg\\b|\\bmoment of reckoning\\b",
+      "category": "political_commentary_cliche",
+      "reason": "Melodramatic AI political narration cliché.",
+      "source": "AI creative & political prose audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verbal campaign stump rhetoric explicitly attributed to a populist orator"]
+    },
+    {
+      "entry": "corridors of power",
+      "regex": "\\b(?:corridors|halls) of power\\b",
+      "category": "political_commentary_cliche",
+      "reason": "Tired political thriller cliché heavily favored by LLMs.",
+      "source": "Political writing & LLM trope audits",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Reference to C.P. Snow's 1964 novel"]
+    },
+    {
+      "entry": "let out a breath they didn't know they were holding",
+      "regex": "\\blet out a breath (?:he|she|they|i) didn'?t (?:know|realize)\\b",
+      "category": "dialogue_and_body_tic",
+      "reason": "Iconic LLM fiction respiratory cliché.",
+      "source": "Creative-writing AI tell studies; Sam Paech slop lists",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "knuckles turned white",
+      "regex": "\\bknuckles (?:turned|turning|went|going) white\\b|\\bwhite-knuckled\\b",
+      "category": "dialogue_and_body_tic",
+      "reason": "Repetitive LLM physical tension shorthand.",
+      "source": "AI fiction physical-indicator audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "a beat of silence",
+      "regex": "\\ba beat of silence\\b|\\ba heavy silence (?:hung|settled|fell)\\b|\\bthe words hung in the air\\b",
+      "category": "dialogue_and_body_tic",
+      "reason": "Cinematic screenplay-derived LLM dialogue filler.",
+      "source": "AI roleplay & creative-writing tell studies",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "eyes narrowed",
+      "regex": "\\beyes narrowed\\b|\\bjaw tightened\\b|\\bstraightened (?:his|her|their) spine\\b",
+      "category": "dialogue_and_body_tic",
+      "reason": "Repetitive AI micro-expression rotation replacing subtext in dialogue.",
+      "source": "AI fiction physical-indicator audits",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Occasional grounded physical reaction if not repeated within a session"]
+    },
+    {
+      "entry": "electric tension crackled",
+      "regex": "\\belectric tension\\b|\\bshivers? down (?:his|her|their|my|your) spine\\b|\\bshadows danced\\b",
+      "category": "generic_atmosphere",
+      "reason": "Over-the-top AI thriller/romance atmospheric clichés.",
+      "source": "LLM fiction cliché audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "and just like that",
+      "regex": "\\band just like that\\b",
+      "category": "narrative_structure_tic",
+      "reason": "Artificial LLM dramatic-fragment pivot.",
+      "source": "AI creative & news prose analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Casual spoken dialogue by an informal character"]
+    },
+    {
+      "entry": "steely gaze / razor-sharp intellect",
+      "regex": "\\bsteely gaze\\b|\\brazor-sharp intellect\\b|\\bpiercing (?:blue|grey|green) eyes\\b|\\bquiet intensity\\b|\\bcalculated smile\\b",
+      "category": "character_description_cliche",
+      "reason": "Stock AI character portrait templates that make every politician look identical.",
+      "source": "LLM character-description audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None; describe specific posture, clothing, habits, or concrete career history"]
+    },
+    {
+      "entry": "shadowy cabal",
+      "regex": "\\bshadowy cabal\\b|\\bdark underbelly\\b|\\bsmoking gun\\b",
+      "category": "event_generation_cliche",
+      "reason": "Pulp conspiracy-thriller shorthand replacing realistic institutional incentives.",
+      "source": "Political RP & LLM trope analyses",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Direct quote from a partisan pundit or tabloid"]
+    },
+    {
+      "entry": "beacon of hope",
+      "regex": "\\bbeacon of (?:hope|stability|democracy|freedom|progress)\\b",
+      "category": "overused_metaphor",
+      "reason": "Excess LLM cliché flagged in WP:AISIGNS and Kobak et al.",
+      "source": "Wikipedia:Signs of AI writing (WP:AISIGNS)",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verbatim scripted campaign speech specifically mocked or quoted"]
+    }
+  ]
+}

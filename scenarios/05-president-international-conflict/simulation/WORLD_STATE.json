@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "campaign_id": "05-president-international-conflict",
+  "campaign_name": "The Cape Corvo Gas Standoff",
+  "scenario_type": "fictional",
+  "start_date": "2026-02-03",
+  "current_date": "2026-02-03",
+  "tick_day": 0,
+  "paused": false,
+  "time_speed": "daily",
+  "player_character_id": "char_tomas_ferreira",
+  "focus_country_id": "MONTALVO",
+  "countries": {
+    "MONTALVO": {
+      "id": "MONTALVO",
+      "name": "Republic of Montalvo",
+      "regime_type": "semi_presidential_republic",
+      "head_of_state_id": "char_tomas_ferreira",
+      "head_of_government_id": "char_ines_delgado",
+      "stability": 65.0,
+      "government_approval": 48.0,
+      "gdp_usd_billions": 246.5,
+      "inflation_pct": 4.1,
+      "unemployment_pct": 7.9,
+      "debt_to_gdp_pct": 84.5,
+      "detail_file": "countries/MONTALVO.json"
+    },
+    "CALDERA": {
+      "id": "CALDERA",
+      "name": "Republic of Caldera",
+      "regime_type": "presidential_republic",
+      "head_of_state_id": "char_cal_pres",
+      "head_of_government_id": "char_cal_pres",
+      "stability": 70.0,
+      "government_approval": 52.0,
+      "gdp_usd_billions": 318.0,
+      "inflation_pct": 3.6,
+      "unemployment_pct": 6.5,
+      "debt_to_gdp_pct": 62.0,
+      "detail_file": "countries/CALDERA.json"
+    }
+  },
+  "bilateral_relations": [
+    {
+      "country_a": "MONTALVO",
+      "country_b": "CALDERA",
+      "trust": -32,
+      "hostility": 76,
+      "status": "crisis",
+      "treaties": [
+        "UNCLOS"
+      ]
+    }
+  ],
+  "active_conflicts": [
+    {
+      "conflict_id": "cf_corvo_2026",
+      "name": "Cape Corvo Maritime Standoff",
+      "type": "border_skirmish",
+      "start_date": "2026-02-03",
+      "belligerents": [
+        "MONTALVO",
+        "CALDERA"
+      ],
+      "territorial_control": {
+        "MONTALVO": 55,
+        "CALDERA": 45
+      },
+      "status": "active",
+      "casualties_total": 0,
+      "displaced_total": 0
+    }
+  ],
+  "scheduled_deadlines": [
+    {
+      "id": "dl_unsc_brief",
+      "date": "2026-02-09",
+      "engine": "international-organisations",
+      "title": "Emergency Regional Maritime Security Council Session",
+      "country_id": "MONTALVO",
+      "interrupt_skip": true,
+      "status": "pending"
+    }
+  ],
+  "global_indicators": {
+    "oil_usd_per_barrel": 84.0,
+    "global_growth_pct": 2.6,
+    "global_tension_index": 66.0,
+    "commodity_index": 107.0,
+    "climate_anomaly_c": 1.38
+  },
+  "divergence_log": [
+    {
+      "date": "2026-02-03",
+      "summary": "Calderan frigates escort a gas survey rig into disputed Cape Corvo waters.",
+      "classification": "divergent_sim"
+    }
+  ]
+}

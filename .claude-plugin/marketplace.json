@@ -1,0 +1,109 @@
+{
+  "name": "political-roleplay-agent-skills",
+  "owner": { "name": "polis-project" },
+  "metadata": {
+    "description": "Polis: modular Agent Skills ecosystem turning any LLM into a persistent, day-by-day political and geopolitical roleplaying simulator."
+  },
+  "plugins": [
+    {
+      "name": "polis-all",
+      "source": "./",
+      "description": "Complete Polis ecosystem: the Polis master router skill plus all 29 runtime, core engine, and expansion skills.",
+      "strict": false,
+      "skills": [
+        "./polis",
+        "./skills/runtime/sim-session-setup",
+        "./skills/runtime/sim-time-tick",
+        "./skills/runtime/sim-state-persistence",
+        "./skills/runtime/sim-autonomous-actors",
+        "./skills/runtime/sim-consistency-qa",
+        "./skills/runtime/sim-anti-slop",
+        "./skills/runtime/sim-cheats-sandbox",
+        "./skills/runtime/sim-research-grounding",
+        "./skills/engines/world-global-affairs",
+        "./skills/engines/domestic-politics",
+        "./skills/engines/media-information",
+        "./skills/engines/war-military",
+        "./skills/engines/economy-finance",
+        "./skills/engines/elections-campaigns",
+        "./skills/engines/society-public-opinion",
+        "./skills/engines/intelligence-espionage",
+        "./skills/engines/law-institutions",
+        "./skills/engines/diplomacy-negotiations",
+        "./skills/engines/character-personal-life",
+        "./skills/engines/crisis-events",
+        "./skills/engines/tech-science-infrastructure",
+        "./skills/engines/trade-development",
+        "./skills/engines/history-timeline",
+        "./skills/expansions/corruption-lobbying-patronage",
+        "./skills/expansions/federal-regional-politics",
+        "./skills/expansions/energy-climate-resources",
+        "./skills/expansions/crime-justice-policing",
+        "./skills/expansions/religion-culture-labour",
+        "./skills/expansions/international-organisations"
+      ]
+    },
+    {
+      "name": "polis",
+      "source": "./",
+      "description": "Polis master simulation router skill, command registry, and presentation modes.",
+      "strict": false,
+      "skills": [
+        "./polis"
+      ]
+    },
+    {
+      "name": "runtime",
+      "source": "./",
+      "description": "Core simulation runtime: setup, daily ticks, persistence, autonomous actors, QA, anti-slop, cheats, and research grounding.",
+      "strict": false,
+      "skills": [
+        "./skills/runtime/sim-session-setup",
+        "./skills/runtime/sim-time-tick",
+        "./skills/runtime/sim-state-persistence",
+        "./skills/runtime/sim-autonomous-actors",
+        "./skills/runtime/sim-consistency-qa",
+        "./skills/runtime/sim-anti-slop",
+        "./skills/runtime/sim-cheats-sandbox",
+        "./skills/runtime/sim-research-grounding"
+      ]
+    },
+    {
+      "name": "engines",
+      "source": "./",
+      "description": "All 15 core political, geopolitical, economic, military, media, electoral, legal, diplomatic, and historical engines.",
+      "strict": false,
+      "skills": [
+        "./skills/engines/world-global-affairs",
+        "./skills/engines/domestic-politics",
+        "./skills/engines/media-information",
+        "./skills/engines/war-military",
+        "./skills/engines/economy-finance",
+        "./skills/engines/elections-campaigns",
+        "./skills/engines/society-public-opinion",
+        "./skills/engines/intelligence-espionage",
+        "./skills/engines/law-institutions",
+        "./skills/engines/diplomacy-negotiations",
+        "./skills/engines/character-personal-life",
+        "./skills/engines/crisis-events",
+        "./skills/engines/tech-science-infrastructure",
+        "./skills/engines/trade-development",
+        "./skills/engines/history-timeline"
+      ]
+    },
+    {
+      "name": "expansions",
+      "source": "./",
+      "description": "Six specialized depth engines: lobbying/patronage, federalism, energy/climate, policing/borders, unions/culture, and international organisations.",
+      "strict": false,
+      "skills": [
+        "./skills/expansions/corruption-lobbying-patronage",
+        "./skills/expansions/federal-regional-politics",
+        "./skills/expansions/energy-climate-resources",
+        "./skills/expansions/crime-justice-policing",
+        "./skills/expansions/religion-culture-labour",
+        "./skills/expansions/international-organisations"
+      ]
+    }
+  ]
+}

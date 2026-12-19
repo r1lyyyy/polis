@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "party_libdem",
+  "name": "Liberal Democrats",
+  "actor_type": "political_party",
+  "country_id": "UK",
+  "leader_id": null,
+  "institutional_character": "Tactical-voting constituency specialists",
+  "short_term_objectives": [
+    "Win West Midlands by-election via health and commuter discontent"
+  ],
+  "long_term_strategy": "Expand past 80 Commons seats",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_party_libdem_1",
+      "goal": "Win West Midlands by-election via health and commuter discontent",
+      "status": "active",
+      "started_date": "2025-09-10",
+      "next_review_date": "2025-10-16"
+    }
+  ]
+}

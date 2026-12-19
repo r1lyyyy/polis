@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "party_dvp",
+  "name": "German People's Party",
+  "actor_type": "political_party",
+  "country_id": "DEU_WEIMAR",
+  "leader_id": null,
+  "institutional_character": "Industrialist-liberal coalition partner",
+  "short_term_objectives": [
+    "Cap employer payroll contributions to unemployment fund"
+  ],
+  "long_term_strategy": "Secure Young Plan ratification and tax cuts",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_party_dvp_1",
+      "goal": "Cap employer payroll contributions to unemployment fund",
+      "status": "active",
+      "started_date": "1929-10-29",
+      "next_review_date": "1929-11-15"
+    }
+  ]
+}

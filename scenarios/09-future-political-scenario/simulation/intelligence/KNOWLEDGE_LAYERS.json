@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact_grid_2034",
+      "created_date": "2034-03-01",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "Projected March 2034 reserve margin sits at 4.1% during low-wind evenings.",
+      "publicly_known": true,
+      "classification": "public",
+      "source_event_id": "ev_grid_2034",
+      "confidence": 1.0
+    }
+  ],
+  "actor_knowledge": {
+    "org_north_sea_grid": [
+      "fact_grid_2034"
+    ]
+  },
+  "player_known_ids": [
+    "fact_grid_2034"
+  ],
+  "player_beliefs": [
+    {
+      "fact_id": "fact_grid_2034",
+      "acquired_date": "2034-03-01",
+      "channel": "DESNZ morning load chart",
+      "player_confidence": "confirmed"
+    }
+  ]
+}

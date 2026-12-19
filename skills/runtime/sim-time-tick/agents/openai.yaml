@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily Time & Simulation Tick Engine"
+  short_description: "Run the 10-step daily tick, multi-day skips and deadlines"
+  default_prompt: "Use $sim-time-tick to plan and execute the daily simulation tick pipeline."

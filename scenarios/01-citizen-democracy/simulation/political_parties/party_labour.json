@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "party_labour",
+  "name": "Labour Party",
+  "actor_type": "political_party",
+  "country_id": "UK",
+  "leader_id": "char_keir_starmer",
+  "institutional_character": "Governing Westminster majority party",
+  "short_term_objectives": [
+    "Hold fiscal rules while calming northern backbenchers"
+  ],
+  "long_term_strategy": "Deliver housing and rail stabilization before 2029",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_party_labour_1",
+      "goal": "Hold fiscal rules while calming northern backbenchers",
+      "status": "active",
+      "started_date": "2025-06-01",
+      "next_review_date": "2025-06-20"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://polis.local/schemas/character_state.schema.json",
+  "title": "Polis Character State",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "is_player",
+    "alive",
+    "birth_date",
+    "nationality",
+    "current_location",
+    "role",
+    "ideology",
+    "personality",
+    "voice_profile",
+    "reputation",
+    "finances",
+    "memory_log"
+  ],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "is_player": { "type": "boolean" },
+    "alive": { "type": "boolean" },
+    "birth_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "death_date": { "type": ["string", "null"] },
+    "nationality": { "type": "string" },
+    "current_location": {
+      "type": "object",
+      "required": ["country_id", "city"],
+      "properties": {
+        "country_id": { "type": "string" },
+        "city": { "type": "string" }
+      }
+    },
+    "role": {
+      "type": "object",
+      "required": ["category", "title", "institution_id"],
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": [
+            "citizen",
+            "journalist",
+            "politician",
+            "party_member",
+            "diplomat",
+            "military_officer",
+            "businessperson",
+            "activist",
+            "civil_servant",
+            "judge",
+            "intelligence_officer",
+            "monarch",
+            "head_of_government",
+            "head_of_state"
+          ]
+        },
+        "title": { "type": "string" },
+        "institution_id": { "type": "string" },
+        "party_id": { "type": ["string", "null"] },
+        "clearance_level": { "type": "string", "enum": ["public", "party_internal", "departmental", "cabinet", "top_secret"] }
+      }
+    },
+    "ideology": {
+      "type": "object",
+      "required": ["summary", "economic_axis", "institutional_axis"],
+      "properties": {
+        "summary": { "type": "string" },
+        "economic_axis": { "type": "number", "minimum": -100, "maximum": 100 },
+        "institutional_axis": { "type": "number", "minimum": -100, "maximum": 100 }
+      }
+    },
+    "personality": {
+      "type": "object",
+      "required": ["traits", "ambitions", "strengths", "weaknesses"],
+      "properties": {
+        "traits": { "type": "array", "items": { "type": "string" } },
+        "ambitions": { "type": "array", "items": { "type": "string" } },
+        "strengths": { "type": "array", "items": { "type": "string" } },
+        "weaknesses": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "voice_profile": {
+      "type": "object",
+      "required": ["register", "cadence", "verbal_habits"],
+      "properties": {
+        "register": { "type": "string" },
+        "cadence": { "type": "string" },
+        "verbal_habits": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "reputation": {
+      "type": "object",
+      "required": ["public_recognition", "credibility", "integrity_perception"],
+      "properties": {
+        "public_recognition": { "type": "number", "minimum": 0, "maximum": 100 },
+        "credibility": { "type": "number", "minimum": 0, "maximum": 100 },
+        "integrity_perception": { "type": "number", "minimum": 0, "maximum": 100 }
+      }
+    },
+    "finances": {
+      "type": "object",
+      "required": ["currency", "liquid_assets", "annual_income"],
+      "properties": {
+        "currency": { "type": "string" },
+        "liquid_assets": { "type": "number" },
+        "annual_income": { "type": "number" },
+        "debts": { "type": "number", "minimum": 0 }
+      }
+    },
+    "personal_circumstances": {
+      "type": "object",
+      "properties": {
+        "family": { "type": "array", "items": { "type": "string" } },
+        "obligations": { "type": "array", "items": { "type": "string" } },
+        "stress_load": { "type": "number", "minimum": 0, "maximum": 100 }
+      }
+    },
+    "memory_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "event_id", "impression"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "event_id": { "type": "string" },
+          "impression": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "org_north_sea_grid",
+  "name": "North Sea Interconnector Authority",
+  "actor_type": "international_organisation",
+  "country_id": "UK",
+  "leader_id": null,
+  "institutional_character": "Joint UK-EU HVDC grid operator",
+  "short_term_objectives": [
+    "Balance winter wind troughs against hyperscale data-center peak draw"
+  ],
+  "long_term_strategy": "Integrate offshore wind and nuclear baseload across 6 countries",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_org_north_sea_grid_1",
+      "goal": "Balance winter wind troughs against hyperscale data-center peak draw",
+      "status": "active",
+      "started_date": "2034-03-01",
+      "next_review_date": "2034-03-20"
+    }
+  ]
+}

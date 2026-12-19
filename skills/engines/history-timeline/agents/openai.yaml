@@ -1,0 +1,4 @@
+interface:
+  display_name: "History & Timeline Engine"
+  short_description: "Log chronicles and track historical vs alternate divergence"
+  default_prompt: "Use $history-timeline to append chronicle records, track alternate-history divergence, and enforce anti-railroading causality."

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "org_northern_rail_branch",
+  "name": "Northern Rail Workers Branch 14",
+  "actor_type": "labour_union",
+  "country_id": "UK",
+  "leader_id": "char_graham_byrne",
+  "institutional_character": "Disciplined regional union committee",
+  "short_term_objectives": [
+    "Win 4.5% pay restoration without losing commuter sympathy"
+  ],
+  "long_term_strategy": "Preserve depot staffing ahead of franchise reform",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_org_northern_rail_branch_1",
+      "goal": "Win 4.5% pay restoration without losing commuter sympathy",
+      "status": "active",
+      "started_date": "2025-06-01",
+      "next_review_date": "2025-06-15"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "International Organisations Engine"
+  short_description: "Model UNSC, IMF bailouts, regional blocs, ICC and WTO rules"
+  default_prompt: "Use $international-organisations to resolve UNSC votes, IMF conditionality, regional bloc decisions, ICC warrants, WTO disputes, and multilateral sanctions."

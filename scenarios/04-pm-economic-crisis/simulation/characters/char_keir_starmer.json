@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "char_keir_starmer",
+  "name": "Keir Starmer",
+  "is_player": true,
+  "alive": true,
+  "birth_date": "1962-09-02",
+  "death_date": null,
+  "nationality": "British",
+  "current_location": {
+    "country_id": "UK",
+    "city": "London"
+  },
+  "role": {
+    "category": "head_of_government",
+    "title": "Prime Minister",
+    "institution_id": "party_labour",
+    "party_id": "party_labour",
+    "clearance_level": "top_secret"
+  },
+  "ideology": {
+    "summary": "Institutional centre-left",
+    "economic_axis": -15,
+    "institutional_axis": 55
+  },
+  "personality": {
+    "traits": [
+      "pragmatic",
+      "stubborn",
+      "detail-oriented"
+    ],
+    "ambitions": [
+      "protect local livelihoods",
+      "build lasting credibility"
+    ],
+    "strengths": [
+      "budget literacy",
+      "calm under questioning"
+    ],
+    "weaknesses": [
+      "impatient with party committees"
+    ]
+  },
+  "voice_profile": {
+    "register": "plainspoken",
+    "cadence": "short practical sentences",
+    "verbal_habits": [
+      "cites concrete costs before slogans"
+    ]
+  },
+  "reputation": {
+    "public_recognition": 68,
+    "credibility": 64,
+    "integrity_perception": 66
+  },
+  "finances": {
+    "currency": "GBP",
+    "liquid_assets": 24000,
+    "annual_income": 46000,
+    "debts": 8000
+  },
+  "personal_circumstances": {
+    "family": [
+      "sister in regional transit"
+    ],
+    "obligations": [
+      "monthly mortgage"
+    ],
+    "stress_load": 38
+  },
+  "memory_log": []
+}

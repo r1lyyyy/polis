@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "baseline_date": "2026-02-03",
+  "sources": [
+    {
+      "source_id": "src_montalvo_canon",
+      "title": "Polis Grounded Fictional Baseline — Republic of Montalvo",
+      "publisher": "Polis Project Benchmark Pack",
+      "url": null,
+      "published_date": "2026-01-15",
+      "retrieved_date": "2026-12-19",
+      "confidence": "high",
+      "claims_supported": [
+        "Coastal Mediterranean-Atlantic semi-presidential republic of 11.4M people facing port privatization strikes, regional water scarcity, and maritime gas boundary talks."
+      ]
+    }
+  ],
+  "known_uncertainties": [
+    "Fictional country designed for open geopolitical and domestic testing without real-world historical baggage."
+  ]
+}

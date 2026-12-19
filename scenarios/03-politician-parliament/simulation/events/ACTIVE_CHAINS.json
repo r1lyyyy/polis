@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "chains": [
+    {
+      "chain_id": "ch_byel_2025",
+      "title": "Coventry South-West By-Election",
+      "category": "political_scandal",
+      "status": "active",
+      "started_date": "2025-09-10",
+      "current_stage": 1,
+      "severity": 2,
+      "involved_countries": [
+        "UK"
+      ],
+      "prerequisites": [],
+      "next_escalation_date": "2025-10-16",
+      "events": [
+        {
+          "event_id": "ev_byel_writ",
+          "date": "2025-09-10",
+          "summary": "By-election writ issued with 36-day campaign window.",
+          "origin": "autonomous_actor",
+          "caused_by_event_id": null
+        }
+      ]
+    }
+  ]
+}

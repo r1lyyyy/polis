@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autonomous World Actors"
+  short_description: "Run independent actor agendas and enforce epistemic layers"
+  default_prompt: "Use $sim-autonomous-actors to resolve independent actor initiatives and enforce information asymmetry."

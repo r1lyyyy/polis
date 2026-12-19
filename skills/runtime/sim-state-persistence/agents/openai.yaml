@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulation State Persistence"
+  short_description: "Manage atomic saves, slots, backups, recovery and migrations"
+  default_prompt: "Use $sim-state-persistence to save, load, migrate, or recover simulation state."

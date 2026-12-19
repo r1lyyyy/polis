@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact_obr_public",
+      "created_date": "2025-10-14",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "UK 10-year gilt yields rose 48 basis points after inflation reached 5.4%.",
+      "publicly_known": true,
+      "classification": "public",
+      "source_event_id": "ev_gilt_spike",
+      "confidence": 1.0
+    },
+    {
+      "fact_id": "fact_mpc_hawk",
+      "created_date": "2025-10-14",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "Six of nine MPC members lean toward a 25bp hike if the Autumn Budget widens the deficit.",
+      "publicly_known": false,
+      "classification": "cabinet",
+      "source_event_id": "ev_gilt_spike",
+      "confidence": 0.85
+    }
+  ],
+  "actor_knowledge": {
+    "org_boe": [
+      "fact_obr_public",
+      "fact_mpc_hawk"
+    ],
+    "party_labour": [
+      "fact_obr_public"
+    ]
+  },
+  "player_known_ids": [
+    "fact_obr_public"
+  ],
+  "player_beliefs": [
+    {
+      "fact_id": "fact_obr_public",
+      "acquired_date": "2025-10-14",
+      "channel": "HM Treasury morning note",
+      "player_confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elections & Political Campaign Engine"
+  short_description: "Run electoral systems, polling, campaigns and seat allocation"
+  default_prompt: "Use $elections-campaigns to model polls, campaigns, deterministic seat allocation, and coalition math."

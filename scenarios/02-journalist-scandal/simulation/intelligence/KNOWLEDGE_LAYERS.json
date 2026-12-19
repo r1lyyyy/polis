@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact_pier_public",
+      "created_date": "2026-01-15",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "The Port Authority issued a 38M MVP no-bid crane maintenance waiver in December 2025.",
+      "publicly_known": true,
+      "classification": "public",
+      "source_event_id": "ev_pier_waiver",
+      "confidence": 1.0
+    },
+    {
+      "fact_id": "fact_kickback_secret",
+      "created_date": "2026-01-15",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "A shell consultancy tied to Finance Minister Castellanos's brother-in-law invoiced 4.2M MVP from the winning bidder.",
+      "publicly_known": false,
+      "classification": "clandestine",
+      "source_event_id": "ev_pier_waiver",
+      "confidence": 0.98
+    }
+  ],
+  "actor_knowledge": {
+    "org_salina_port_auth": [
+      "fact_pier_public",
+      "fact_kickback_secret"
+    ],
+    "party_civic_democrats": [
+      "fact_pier_public"
+    ]
+  },
+  "player_known_ids": [
+    "fact_pier_public"
+  ],
+  "player_beliefs": [
+    {
+      "fact_id": "fact_pier_public",
+      "acquired_date": "2026-01-15",
+      "channel": "Public tender registry",
+      "player_confidence": "confirmed"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "char_tomas_ferreira",
+  "name": "Tomas Ferreira",
+  "is_player": true,
+  "alive": true,
+  "birth_date": "1961-05-19",
+  "death_date": null,
+  "nationality": "Montalvan",
+  "current_location": {
+    "country_id": "MONTALVO",
+    "city": "Puerto Salina"
+  },
+  "role": {
+    "category": "head_of_state",
+    "title": "President of the Republic",
+    "institution_id": "party_civic_democrats",
+    "party_id": null,
+    "clearance_level": "top_secret"
+  },
+  "ideology": {
+    "summary": "Cautious constitutional realist",
+    "economic_axis": 15,
+    "institutional_axis": 64
+  },
+  "personality": {
+    "traits": [
+      "pragmatic",
+      "stubborn",
+      "detail-oriented"
+    ],
+    "ambitions": [
+      "protect local livelihoods",
+      "build lasting credibility"
+    ],
+    "strengths": [
+      "budget literacy",
+      "calm under questioning"
+    ],
+    "weaknesses": [
+      "impatient with party committees"
+    ]
+  },
+  "voice_profile": {
+    "register": "plainspoken",
+    "cadence": "short practical sentences",
+    "verbal_habits": [
+      "cites concrete costs before slogans"
+    ]
+  },
+  "reputation": {
+    "public_recognition": 68,
+    "credibility": 64,
+    "integrity_perception": 66
+  },
+  "finances": {
+    "currency": "MVP",
+    "liquid_assets": 24000,
+    "annual_income": 46000,
+    "debts": 8000
+  },
+  "personal_circumstances": {
+    "family": [
+      "sister in regional transit"
+    ],
+    "obligations": [
+      "monthly mortgage"
+    ],
+    "stress_load": 38
+  },
+  "memory_log": []
+}

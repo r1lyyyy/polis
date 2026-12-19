@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "difficulty": "standard",
+  "realism_mode": "grounded_realistic",
+  "cheat_mode": "disabled",
+  "briefing_verbosity": "standard",
+  "anti_slop_enforcement": "strict",
+  "subagent_delegation": "auto_when_available",
+  "auto_backup_on_tick": true,
+  "god_mode": false,
+  "allow_history_rewrite": false
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "campaign_id": "08-historical-alternate-history",
+  "campaign_name": "Berlin, Black Tuesday — October 1929",
+  "scenario_type": "historical",
+  "start_date": "1929-10-29",
+  "current_date": "1929-10-29",
+  "tick_day": 0,
+  "paused": false,
+  "time_speed": "daily",
+  "player_character_id": "char_player",
+  "focus_country_id": "DEU_WEIMAR",
+  "countries": {
+    "DEU_WEIMAR": {
+      "id": "DEU_WEIMAR",
+      "name": "German Reich (Weimar Republic)",
+      "regime_type": "semi_presidential_republic",
+      "head_of_state_id": "char_hindenburg",
+      "head_of_government_id": "char_hermann_muller",
+      "stability": 52.0,
+      "government_approval": 38.0,
+      "gdp_usd_billions": 19.5,
+      "inflation_pct": 1.5,
+      "unemployment_pct": 8.5,
+      "debt_to_gdp_pct": 38.0,
+      "detail_file": "countries/DEU_WEIMAR.json"
+    },
+    "FRA_1929": {
+      "id": "FRA_1929",
+      "name": "French Third Republic",
+      "regime_type": "parliamentary_democracy",
+      "head_of_state_id": "char_doumergue",
+      "head_of_government_id": "char_briand",
+      "stability": 66.0,
+      "government_approval": 46.0,
+      "gdp_usd_billions": 16.4,
+      "inflation_pct": 1.8,
+      "unemployment_pct": 2.5,
+      "debt_to_gdp_pct": 130.0,
+      "detail_file": "countries/FRA_1929.json"
+    }
+  },
+  "bilateral_relations": [
+    {
+      "country_a": "DEU_WEIMAR",
+      "country_b": "FRA_1929",
+      "trust": 18,
+      "hostility": 34,
+      "status": "neutral",
+      "treaties": [
+        "Locarno Treaties",
+        "Young Plan Draft"
+      ]
+    }
+  ],
+  "active_conflicts": [],
+  "scheduled_deadlines": [
+    {
+      "id": "dl_young_plan_ref",
+      "date": "1929-12-22",
+      "engine": "elections-campaigns",
+      "title": "National Referendum on the Freedom Law (Anti-Young Plan)",
+      "country_id": "DEU_WEIMAR",
+      "interrupt_skip": true,
+      "status": "pending"
+    }
+  ],
+  "global_indicators": {
+    "oil_usd_per_barrel": 1.27,
+    "global_growth_pct": -1.5,
+    "global_tension_index": 58.0,
+    "commodity_index": 89.0,
+    "climate_anomaly_c": -0.15
+  },
+  "divergence_log": [
+    {
+      "date": "1929-10-29",
+      "summary": "Verified historical baseline: May 1928 Reichstag (491 seats), Hermann Müller Grand Coalition, Wall Street Crash news reaching Berlin.",
+      "classification": "historical_baseline"
+    }
+  ]
+}

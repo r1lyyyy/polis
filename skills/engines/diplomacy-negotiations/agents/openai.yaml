@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diplomacy & Negotiations Engine"
+  short_description: "Model summits, backchannels, foreign personas and treaties"
+  default_prompt: "Use $diplomacy-negotiations to resolve summits, bilateral talks, backchannels, and treaty ratification."

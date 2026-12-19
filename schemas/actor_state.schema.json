@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://polis.local/schemas/actor_state.schema.json",
+  "title": "Polis Autonomous Actor State",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "actor_type",
+    "country_id",
+    "leader_id",
+    "institutional_character",
+    "short_term_objectives",
+    "long_term_strategy",
+    "resources",
+    "authority_scope",
+    "active_initiatives"
+  ],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "actor_type": {
+      "type": "string",
+      "enum": [
+        "political_party",
+        "government_department",
+        "foreign_government",
+        "military_command",
+        "intelligence_agency",
+        "media_organisation",
+        "corporation",
+        "labour_union",
+        "religious_institution",
+        "civil_society_ngo",
+        "international_organisation",
+        "regional_government",
+        "criminal_syndicate"
+      ]
+    },
+    "country_id": { "type": "string" },
+    "leader_id": { "type": ["string", "null"] },
+    "institutional_character": { "type": "string" },
+    "short_term_objectives": { "type": "array", "items": { "type": "string" } },
+    "long_term_strategy": { "type": "string" },
+    "resources": {
+      "type": "object",
+      "required": ["budget_index", "influence_index", "organizational_cohesion"],
+      "properties": {
+        "budget_index": { "type": "number", "minimum": 0, "maximum": 100 },
+        "influence_index": { "type": "number", "minimum": 0, "maximum": 100 },
+        "organizational_cohesion": { "type": "number", "minimum": 0, "maximum": 100 }
+      }
+    },
+    "authority_scope": { "type": "array", "items": { "type": "string" } },
+    "active_initiatives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "goal", "status", "started_date"],
+        "properties": {
+          "id": { "type": "string" },
+          "goal": { "type": "string" },
+          "status": { "type": "string", "enum": ["planning", "active", "stalled", "completed", "abandoned"] },
+          "started_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "next_review_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+        }
+      }
+    }
+  }
+}

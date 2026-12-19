@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "CALDERA",
+  "name": "Republic of Caldera",
+  "capital": "Port Viana",
+  "population": 16800000,
+  "regime_type": "presidential_republic",
+  "constitution": {
+    "type": "codified_republican",
+    "term_years": 4,
+    "judicial_independence": 70,
+    "emergency_powers_active": false,
+    "federal_structure": "unitary"
+  },
+  "executive": {
+    "head_of_state_id": "char_cal_pres",
+    "head_of_government_id": "char_cal_pres",
+    "ruling_coalition_party_ids": [
+      "party_caldera_gov"
+    ],
+    "cabinet": [
+      {
+        "portfolio": "Head of Government",
+        "character_id": "char_cal_pres",
+        "party_id": "party_caldera_gov",
+        "appointed_date": "2024-01-10"
+      }
+    ],
+    "political_capital": 54,
+    "legitimacy": 74
+  },
+  "legislature": {
+    "name": "National Assembly",
+    "electoral_system": "pr_dhondt",
+    "total_seats": 200,
+    "majority_threshold": 101,
+    "next_election_date": "2028-05-14",
+    "seats_by_party": {
+      "party_caldera_gov": 108,
+      "party_caldera_opp": 92
+    }
+  },
+  "economy": {
+    "currency": "CLD",
+    "gdp_usd_billions": 318.0,
+    "gdp_growth_pct": 1.6,
+    "inflation_pct": 3.6,
+    "unemployment_pct": 6.5,
+    "policy_interest_rate_pct": 4.0,
+    "budget_revenue_billions": 114.5,
+    "budget_expenditure_billions": 124.0,
+    "debt_to_gdp_pct": 62.0,
+    "gini_index": 34.0,
+    "energy_import_dependency_pct": 42.0
+  },
+  "military": {
+    "active_personnel": 48000,
+    "reserve_personnel": 25000,
+    "defense_budget_pct_gdp": 2.0,
+    "readiness": 70,
+    "nuclear_capable": false,
+    "doctrine": "Territorial defense and maritime patrol",
+    "alliances": [
+      "Atlantic Maritime Pact"
+    ]
+  },
+  "society": {
+    "institutional_trust": 52,
+    "polarization": 49,
+    "unrest_level": 26,
+    "press_freedom": 76,
+    "corruption_index": 33,
+    "active_protests": []
+  },
+  "regions": [
+    {
+      "id": "reg_caldera_core",
+      "name": "Port Viana Region",
+      "autonomy_level": 30,
+      "loyalty_to_center": 80,
+      "unrest": 24
+    }
+  ]
+}

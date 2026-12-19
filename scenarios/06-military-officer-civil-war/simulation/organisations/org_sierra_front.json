@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "org_sierra_front",
+  "name": "Alta Sierra Autonomy Defense Committee",
+  "actor_type": "regional_government",
+  "country_id": "MONTALVO",
+  "leader_id": "char_sara_cordeiro",
+  "institutional_character": "Armed highland autonomist coalition",
+  "short_term_objectives": [
+    "Hold Route 7 mountain pass and hydro substation"
+  ],
+  "long_term_strategy": "Force federal revenue-sharing charter before ceasefire",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_org_sierra_front_1",
+      "goal": "Hold Route 7 mountain pass and hydro substation",
+      "status": "active",
+      "started_date": "2026-05-18",
+      "next_review_date": "2026-05-24"
+    }
+  ]
+}

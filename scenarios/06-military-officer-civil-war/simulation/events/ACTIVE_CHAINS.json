@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "chains": [
+    {
+      "chain_id": "ch_sierra_cw",
+      "title": "Alta Sierra Civil Conflict",
+      "category": "military_escalation",
+      "status": "active",
+      "started_date": "2026-04-22",
+      "current_stage": 3,
+      "severity": 5,
+      "involved_countries": [
+        "MONTALVO"
+      ],
+      "prerequisites": [],
+      "next_escalation_date": "2026-05-28",
+      "events": [
+        {
+          "event_id": "ev_route7_clash",
+          "date": "2026-05-18",
+          "summary": "Militia mortar fire stalls supply convoy outside San Lucas.",
+          "origin": "causal",
+          "caused_by_event_id": null
+        }
+      ]
+    }
+  ]
+}

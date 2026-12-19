@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "cheat_id": "cheat-0001",
+      "timestamp_utc": "2026-12-19T12:00:00+00:00",
+      "sim_date": "2027-06-01",
+      "command": "set MONTALVO approval 55",
+      "reason": "Regression test sandbox override (later reverted cleanly)",
+      "target_file": "WORLD_STATE.json",
+      "target_path": "countries.MONTALVO.government_approval",
+      "previous_value": 44.0,
+      "new_value": 55.0,
+      "reverted": true,
+      "reverted_at_utc": "2026-12-19T12:01:00+00:00"
+    }
+  ]
+}

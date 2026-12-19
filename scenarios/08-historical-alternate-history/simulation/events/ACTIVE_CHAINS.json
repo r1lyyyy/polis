@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "chains": [
+    {
+      "chain_id": "ch_weimar_1929",
+      "title": "Weimar Credit Shock & Grand Coalition Budget Impasse",
+      "category": "constitutional_crisis",
+      "status": "active",
+      "started_date": "1929-10-29",
+      "current_stage": 1,
+      "severity": 4,
+      "involved_countries": [
+        "DEU_WEIMAR"
+      ],
+      "prerequisites": [],
+      "next_escalation_date": "1929-12-22",
+      "events": [
+        {
+          "event_id": "ev_black_tuesday",
+          "date": "1929-10-29",
+          "summary": "Wall Street panic reaches Berlin banking desks; DVP and SPD clash over unemployment insurance payroll rates.",
+          "origin": "historical_baseline",
+          "caused_by_event_id": null
+        }
+      ]
+    }
+  ]
+}

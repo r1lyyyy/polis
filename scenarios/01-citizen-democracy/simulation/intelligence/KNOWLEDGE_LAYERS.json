@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact_rail_public",
+      "created_date": "2025-06-01",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "HM Treasury will publish its spending review on 11 June 2025.",
+      "publicly_known": true,
+      "classification": "public",
+      "source_event_id": "ev_rail_review",
+      "confidence": 1.0
+    },
+    {
+      "fact_id": "fact_treasury_cap",
+      "created_date": "2025-06-01",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "Treasury officials privately plan a two-year pause on Manchester-Leeds electrification.",
+      "publicly_known": false,
+      "classification": "cabinet",
+      "source_event_id": "ev_rail_review",
+      "confidence": 0.95
+    }
+  ],
+  "actor_knowledge": {
+    "party_labour": [
+      "fact_rail_public",
+      "fact_treasury_cap"
+    ],
+    "org_northern_rail_branch": [
+      "fact_rail_public"
+    ]
+  },
+  "player_known_ids": [
+    "fact_rail_public"
+  ],
+  "player_beliefs": [
+    {
+      "fact_id": "fact_rail_public",
+      "acquired_date": "2025-06-01",
+      "channel": "BBC News",
+      "player_confidence": "confirmed"
+    }
+  ]
+}

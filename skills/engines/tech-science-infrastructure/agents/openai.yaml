@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tech, Science & Infrastructure Engine"
+  short_description: "Model R&D pipelines, industrial base, infrastructure and tech"
+  default_prompt: "Use $tech-science-infrastructure to resolve R&D programs, infrastructure projects, industrial capacity, and strategic tech competition."

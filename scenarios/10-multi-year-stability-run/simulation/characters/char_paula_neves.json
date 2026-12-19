@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "char_paula_neves",
+  "name": "Paula Neves",
+  "is_player": false,
+  "alive": true,
+  "birth_date": "1979-10-14",
+  "death_date": null,
+  "nationality": "Montalvan",
+  "current_location": {
+    "country_id": "MONTALVO",
+    "city": "Puerto Salina"
+  },
+  "role": {
+    "category": "politician",
+    "title": "Finance Minister",
+    "institution_id": "party_labour_federation",
+    "party_id": "party_labour_federation",
+    "clearance_level": "cabinet"
+  },
+  "ideology": {
+    "summary": "Cautious budget negotiator",
+    "economic_axis": -18,
+    "institutional_axis": 60
+  },
+  "personality": {
+    "traits": [
+      "pragmatic",
+      "stubborn",
+      "detail-oriented"
+    ],
+    "ambitions": [
+      "protect local livelihoods",
+      "build lasting credibility"
+    ],
+    "strengths": [
+      "budget literacy",
+      "calm under questioning"
+    ],
+    "weaknesses": [
+      "impatient with party committees"
+    ]
+  },
+  "voice_profile": {
+    "register": "plainspoken",
+    "cadence": "short practical sentences",
+    "verbal_habits": [
+      "cites concrete costs before slogans"
+    ]
+  },
+  "reputation": {
+    "public_recognition": 68,
+    "credibility": 64,
+    "integrity_perception": 66
+  },
+  "finances": {
+    "currency": "MVP",
+    "liquid_assets": 24000,
+    "annual_income": 46000,
+    "debts": 8000
+  },
+  "personal_circumstances": {
+    "family": [
+      "sister in regional transit"
+    ],
+    "obligations": [
+      "monthly mortgage"
+    ],
+    "stress_load": 38
+  },
+  "memory_log": []
+}

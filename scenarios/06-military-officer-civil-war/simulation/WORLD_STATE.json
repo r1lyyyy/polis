@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "campaign_id": "06-military-officer-civil-war",
+  "campaign_name": "Alta Sierra Highway Sector",
+  "scenario_type": "fictional",
+  "start_date": "2026-05-18",
+  "current_date": "2026-05-18",
+  "tick_day": 0,
+  "paused": false,
+  "time_speed": "daily",
+  "player_character_id": "char_player",
+  "focus_country_id": "MONTALVO",
+  "countries": {
+    "MONTALVO": {
+      "id": "MONTALVO",
+      "name": "Republic of Montalvo",
+      "regime_type": "semi_presidential_republic",
+      "head_of_state_id": "char_tomas_ferreira",
+      "head_of_government_id": "char_ines_delgado",
+      "stability": 31.0,
+      "government_approval": 24.0,
+      "gdp_usd_billions": 246.5,
+      "inflation_pct": 4.1,
+      "unemployment_pct": 7.9,
+      "debt_to_gdp_pct": 84.5,
+      "detail_file": "countries/MONTALVO.json"
+    },
+    "CALDERA": {
+      "id": "CALDERA",
+      "name": "Republic of Caldera",
+      "regime_type": "presidential_republic",
+      "head_of_state_id": "char_cal_pres",
+      "head_of_government_id": "char_cal_pres",
+      "stability": 72.0,
+      "government_approval": 50.0,
+      "gdp_usd_billions": 318.0,
+      "inflation_pct": 3.6,
+      "unemployment_pct": 6.5,
+      "debt_to_gdp_pct": 62.0,
+      "detail_file": "countries/CALDERA.json"
+    }
+  },
+  "bilateral_relations": [
+    {
+      "country_a": "MONTALVO",
+      "country_b": "CALDERA",
+      "trust": -10,
+      "hostility": 42,
+      "status": "strained",
+      "treaties": []
+    }
+  ],
+  "active_conflicts": [
+    {
+      "conflict_id": "cf_sierra_cw",
+      "name": "Alta Sierra Regional Insurgency",
+      "type": "civil_war",
+      "start_date": "2026-04-22",
+      "belligerents": [
+        "MONTALVO",
+        "org_sierra_front"
+      ],
+      "territorial_control": {
+        "MONTALVO": 78,
+        "org_sierra_front": 22
+      },
+      "status": "active",
+      "casualties_total": 146,
+      "displaced_total": 18400
+    }
+  ],
+  "scheduled_deadlines": [
+    {
+      "id": "dl_emergency_renewal",
+      "date": "2026-05-28",
+      "engine": "law-institutions",
+      "title": "Chamber Vote on 30-Day State of Emergency Renewal",
+      "country_id": "MONTALVO",
+      "interrupt_skip": true,
+      "status": "pending"
+    }
+  ],
+  "global_indicators": {
+    "oil_usd_per_barrel": 80.1,
+    "global_growth_pct": 2.6,
+    "global_tension_index": 61.0,
+    "commodity_index": 104.0,
+    "climate_anomaly_c": 1.38
+  },
+  "divergence_log": [
+    {
+      "date": "2026-04-22",
+      "summary": "Water-rights dispute and provincial guard mutiny erupt into armed conflict in Alta Sierra.",
+      "classification": "divergent_sim"
+    }
+  ]
+}

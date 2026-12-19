@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "campaign_id": "03-politician-parliament",
+  "campaign_name": "West Midlands By-Election Bid",
+  "scenario_type": "contemporary",
+  "start_date": "2025-09-10",
+  "current_date": "2025-09-10",
+  "tick_day": 0,
+  "paused": false,
+  "time_speed": "daily",
+  "player_character_id": "char_player",
+  "focus_country_id": "UK",
+  "countries": {
+    "UK": {
+      "id": "UK",
+      "name": "United Kingdom",
+      "regime_type": "constitutional_monarchy",
+      "head_of_state_id": "char_king_charles_iii",
+      "head_of_government_id": "char_keir_starmer",
+      "stability": 73.0,
+      "government_approval": 34.0,
+      "gdp_usd_billions": 3590.0,
+      "inflation_pct": 3.2,
+      "unemployment_pct": 4.4,
+      "debt_to_gdp_pct": 96.4,
+      "detail_file": "countries/UK.json"
+    },
+    "FRA": {
+      "id": "FRA",
+      "name": "France",
+      "regime_type": "semi_presidential_republic",
+      "head_of_state_id": "char_fra_pres",
+      "head_of_government_id": "char_fra_pm",
+      "stability": 70.0,
+      "government_approval": 35.0,
+      "gdp_usd_billions": 3130.0,
+      "inflation_pct": 2.2,
+      "unemployment_pct": 7.4,
+      "debt_to_gdp_pct": 112.0,
+      "detail_file": "countries/FRA.json"
+    }
+  },
+  "bilateral_relations": [
+    {
+      "country_a": "UK",
+      "country_b": "FRA",
+      "trust": 61,
+      "hostility": 9,
+      "status": "allied",
+      "treaties": [
+        "Lancaster House Treaties"
+      ]
+    }
+  ],
+  "active_conflicts": [],
+  "scheduled_deadlines": [
+    {
+      "id": "dl_by_election",
+      "date": "2025-10-16",
+      "engine": "elections-campaigns",
+      "title": "Coventry South-West Parliamentary By-Election",
+      "country_id": "UK",
+      "interrupt_skip": true,
+      "status": "pending"
+    }
+  ],
+  "global_indicators": {
+    "oil_usd_per_barrel": 72.8,
+    "global_growth_pct": 2.8,
+    "global_tension_index": 57.0,
+    "commodity_index": 102.0,
+    "climate_anomaly_c": 1.36
+  },
+  "divergence_log": [
+    {
+      "date": "2025-09-10",
+      "summary": "Incumbent MP retirement triggers Coventry South-West by-election.",
+      "classification": "divergent_sim"
+    }
+  ]
+}

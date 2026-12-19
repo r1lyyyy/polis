@@ -1,0 +1,4 @@
+interface:
+  display_name: "Media & Information Engine"
+  short_description: "Simulate outlets, journalists, leaks, spin and public belief"
+  default_prompt: "Use $media-information to resolve news coverage, leaks, social media narratives, and public framing."

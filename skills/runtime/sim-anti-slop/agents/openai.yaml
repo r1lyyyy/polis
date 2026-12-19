@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anti-AI-Slop Quality Engine"
+  short_description: "Eliminate AI clichés, banned names and robotic prose patterns"
+  default_prompt: "Use $sim-anti-slop to audit candidate names, headlines, dialogue, and prose before committing state."

@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "baseline_metadata": {
+    "country_id": "MONTALVO",
+    "snapshot_date": "2026-01-15",
+    "scenario_type": "fictional",
+    "confidence": "high",
+    "sources": [
+      {
+        "source_id": "src_montalvo_canon",
+        "title": "Polis Grounded Fictional Baseline — Republic of Montalvo",
+        "publisher": "Polis Project Benchmark Pack",
+        "url": null,
+        "published_date": "2026-01-15",
+        "retrieved_date": "2026-12-19",
+        "confidence": "high",
+        "claims_supported": ["Coastal Mediterranean-Atlantic semi-presidential republic of 11.4M people facing port privatization strikes, regional water scarcity, and maritime gas boundary talks."]
+      }
+    ],
+    "known_uncertainties": [
+      "Fictional country designed for open geopolitical and domestic testing without real-world historical baggage."
+    ]
+  },
+  "country": {
+    "schema_version": 1,
+    "id": "MONTALVO",
+    "name": "Republic of Montalvo",
+    "capital": "Puerto Salina",
+    "population": 11420000,
+    "regime_type": "semi_presidential_republic",
+    "constitution": {
+      "type": "codified_1984_republican_charter",
+      "term_years": 4,
+      "judicial_independence": 71,
+      "emergency_powers_active": false,
+      "federal_structure": "devolved"
+    },
+    "executive": {
+      "head_of_state_id": "char_tomas_ferreira",
+      "head_of_government_id": "char_ines_delgado",
+      "ruling_coalition_party_ids": ["party_civic_democrats", "party_coastal_agrarians"],
+      "cabinet": [
+        { "portfolio": "Prime Minister", "character_id": "char_ines_delgado", "party_id": "party_civic_democrats", "appointed_date": "2024-04-12" },
+        { "portfolio": "Finance Minister", "character_id": "char_bruno_castellanos", "party_id": "party_civic_democrats", "appointed_date": "2024-04-12" },
+        { "portfolio": "Foreign Minister", "character_id": "char_marta_soares", "party_id": "party_coastal_agrarians", "appointed_date": "2024-04-12" },
+        { "portfolio": "Defense Minister", "character_id": "char_henrique_almeida", "party_id": "party_civic_democrats", "appointed_date": "2024-04-12" }
+      ],
+      "political_capital": 48,
+      "legitimacy": 73
+    },
+    "legislature": {
+      "name": "Chamber of Deputies",
+      "electoral_system": "pr_dhondt",
+      "total_seats": 180,
+      "majority_threshold": 91,
+      "next_election_date": "2028-03-19",
+      "seats_by_party": {
+        "party_civic_democrats": 68,
+        "party_coastal_agrarians": 27,
+        "party_labour_federation": 49,
+        "party_republican_taxpayers": 24,
+        "party_highland_autonomy": 12
+      }
+    },
+    "economy": {
+      "currency": "MVP",
+      "gdp_usd_billions": 246.5,
+      "gdp_growth_pct": 1.8,
+      "inflation_pct": 4.1,
+      "unemployment_pct": 7.9,
+      "policy_interest_rate_pct": 5.25,
+      "budget_revenue_billions": 86.2,
+      "budget_expenditure_billions": 95.8,
+      "debt_to_gdp_pct": 84.5,
+      "gini_index": 36.8,
+      "energy_import_dependency_pct": 54.0
+    },
+    "military": {
+      "active_personnel": 34500,
+      "reserve_personnel": 21000,
+      "defense_budget_pct_gdp": 1.7,
+      "readiness": 66,
+      "nuclear_capable": false,
+      "doctrine": "Maritime EEZ protection & coastal territorial defense",
+      "alliances": ["Atlantic Maritime Pact"]
+    },
+    "society": {
+      "institutional_trust": 47,
+      "polarization": 58,
+      "unrest_level": 39,
+      "press_freedom": 74,
+      "corruption_index": 41,
+      "active_protests": ["puerto_salina_dockworkers_slowdown"]
+    },
+    "regions": [
+      { "id": "reg_salina_metro", "name": "Salina Metropolitan District", "autonomy_level": 35, "loyalty_to_center": 78, "unrest": 42 },
+      { "id": "reg_alta_sierra", "name": "Alta Sierra", "autonomy_level": 64, "loyalty_to_center": 52, "unrest": 47 },
+      { "id": "reg_valle_sur", "name": "Valle Sur", "autonomy_level": 44, "loyalty_to_center": 74, "unrest": 31 }
+    ]
+  }
+}

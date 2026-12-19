@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "party_civic_democrats",
+  "name": "Civic Democratic Party",
+  "actor_type": "political_party",
+  "country_id": "MONTALVO",
+  "leader_id": "char_ines_delgado",
+  "institutional_character": "Governing centrist party",
+  "short_term_objectives": [
+    "Avoid naval shootout without looking weak on sovereignty"
+  ],
+  "long_term_strategy": "Preserve trade corridor and maritime claim",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_party_civic_democrats_1",
+      "goal": "Avoid naval shootout without looking weak on sovereignty",
+      "status": "active",
+      "started_date": "2026-02-03",
+      "next_review_date": "2026-02-10"
+    }
+  ]
+}

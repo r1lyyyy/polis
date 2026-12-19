@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact_cw_public",
+      "created_date": "2026-05-18",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "18,400 civilians have been displaced along the Route 7 valley since 22 April.",
+      "publicly_known": true,
+      "classification": "public",
+      "source_event_id": "ev_route7_clash",
+      "confidence": 1.0
+    },
+    {
+      "fact_id": "fact_coup_whisper",
+      "created_date": "2026-05-18",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "Two senior generals in Puerto Salina are quietly polling brigade commanders on removing the civilian cabinet if the emergency vote fails.",
+      "publicly_known": false,
+      "classification": "clandestine",
+      "source_event_id": "ev_route7_clash",
+      "confidence": 0.9
+    }
+  ],
+  "actor_knowledge": {
+    "org_sierra_front": [
+      "fact_cw_public"
+    ]
+  },
+  "player_known_ids": [
+    "fact_cw_public"
+  ],
+  "player_beliefs": [
+    {
+      "fact_id": "fact_cw_public",
+      "acquired_date": "2026-05-18",
+      "channel": "Brigade G2 sitrep",
+      "player_confidence": "confirmed"
+    }
+  ]
+}

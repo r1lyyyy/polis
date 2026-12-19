@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "char_player",
+  "name": "Colonel Mateo Nogueira",
+  "is_player": true,
+  "alive": true,
+  "birth_date": "1977-11-28",
+  "death_date": null,
+  "nationality": "Montalvan",
+  "current_location": {
+    "country_id": "MONTALVO",
+    "city": "San Lucas"
+  },
+  "role": {
+    "category": "military_officer",
+    "title": "Commander, 3rd Mechanized Brigade",
+    "institution_id": "org_montalvo_army",
+    "party_id": null,
+    "clearance_level": "departmental"
+  },
+  "ideology": {
+    "summary": "Constitutional professional officer",
+    "economic_axis": 5,
+    "institutional_axis": 70
+  },
+  "personality": {
+    "traits": [
+      "pragmatic",
+      "stubborn",
+      "detail-oriented"
+    ],
+    "ambitions": [
+      "protect local livelihoods",
+      "build lasting credibility"
+    ],
+    "strengths": [
+      "budget literacy",
+      "calm under questioning"
+    ],
+    "weaknesses": [
+      "impatient with party committees"
+    ]
+  },
+  "voice_profile": {
+    "register": "plainspoken",
+    "cadence": "short practical sentences",
+    "verbal_habits": [
+      "cites concrete costs before slogans"
+    ]
+  },
+  "reputation": {
+    "public_recognition": 68,
+    "credibility": 64,
+    "integrity_perception": 66
+  },
+  "finances": {
+    "currency": "MVP",
+    "liquid_assets": 24000,
+    "annual_income": 46000,
+    "debts": 8000
+  },
+  "personal_circumstances": {
+    "family": [
+      "sister in regional transit"
+    ],
+    "obligations": [
+      "monthly mortgage"
+    ],
+    "stress_load": 38
+  },
+  "memory_log": []
+}

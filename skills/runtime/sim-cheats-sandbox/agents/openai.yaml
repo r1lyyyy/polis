@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cheats & Sandbox Mode Engine"
+  short_description: "Manage auditable sandbox overrides, god mode and cheat undo"
+  default_prompt: "Use $sim-cheats-sandbox to configure cheat permissions, apply logged overrides, or revert prior cheats."

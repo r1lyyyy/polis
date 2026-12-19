@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "FRA_1929",
+  "name": "French Third Republic",
+  "capital": "Paris",
+  "population": 41200000,
+  "regime_type": "parliamentary_democracy",
+  "constitution": {
+    "type": "codified_republican",
+    "term_years": 4,
+    "judicial_independence": 70,
+    "emergency_powers_active": false,
+    "federal_structure": "unitary"
+  },
+  "executive": {
+    "head_of_state_id": "char_doumergue",
+    "head_of_government_id": "char_briand",
+    "ruling_coalition_party_ids": [
+      "party_fra_1929_gov"
+    ],
+    "cabinet": [
+      {
+        "portfolio": "Head of Government",
+        "character_id": "char_briand",
+        "party_id": "party_fra_1929_gov",
+        "appointed_date": "1929-07-29"
+      }
+    ],
+    "political_capital": 54,
+    "legitimacy": 74
+  },
+  "legislature": {
+    "name": "National Assembly",
+    "electoral_system": "pr_dhondt",
+    "total_seats": 200,
+    "majority_threshold": 101,
+    "next_election_date": "1932-05-01",
+    "seats_by_party": {
+      "party_fra_1929_gov": 108,
+      "party_fra_1929_opp": 92
+    }
+  },
+  "economy": {
+    "currency": "FRF",
+    "gdp_usd_billions": 16.4,
+    "gdp_growth_pct": 1.6,
+    "inflation_pct": 1.8,
+    "unemployment_pct": 2.5,
+    "policy_interest_rate_pct": 4.0,
+    "budget_revenue_billions": 5.9,
+    "budget_expenditure_billions": 6.4,
+    "debt_to_gdp_pct": 130.0,
+    "gini_index": 34.0,
+    "energy_import_dependency_pct": 42.0
+  },
+  "military": {
+    "active_personnel": 48000,
+    "reserve_personnel": 25000,
+    "defense_budget_pct_gdp": 2.0,
+    "readiness": 70,
+    "nuclear_capable": false,
+    "doctrine": "Territorial defense and maritime patrol",
+    "alliances": [
+      "Atlantic Maritime Pact"
+    ]
+  },
+  "society": {
+    "institutional_trust": 52,
+    "polarization": 49,
+    "unrest_level": 26,
+    "press_freedom": 76,
+    "corruption_index": 33,
+    "active_protests": []
+  },
+  "regions": [
+    {
+      "id": "reg_fra_1929_core",
+      "name": "Paris Region",
+      "autonomy_level": 30,
+      "loyalty_to_center": 80,
+      "unrest": 24
+    }
+  ]
+}

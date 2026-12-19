@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "from": "char_player",
+      "to": "char_carlos_brito",
+      "trust": 24,
+      "warmth": 18,
+      "leverage": 38
+    }
+  ]
+}

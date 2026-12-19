@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "org_boe",
+  "name": "Bank of England Monetary Policy Committee",
+  "actor_type": "government_department",
+  "country_id": "UK",
+  "leader_id": "char_andrew_bailey",
+  "institutional_character": "Statutorily independent inflation targeter",
+  "short_term_objectives": [
+    "Anchor CPI expectations back toward 2%"
+  ],
+  "long_term_strategy": "Defend sterling and central bank credibility",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_org_boe_1",
+      "goal": "Anchor CPI expectations back toward 2%",
+      "status": "active",
+      "started_date": "2025-10-14",
+      "next_review_date": "2025-11-06"
+    }
+  ]
+}

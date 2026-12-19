@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "chains": [
+    {
+      "chain_id": "ch_three_year_arc",
+      "title": "Montalvo 2026-2029 Political & Electoral Cycle",
+      "category": "economic_shock",
+      "status": "resolved",
+      "started_date": "2026-01-15",
+      "current_stage": 3,
+      "severity": 2,
+      "involved_countries": [
+        "MONTALVO",
+        "CALDERA"
+      ],
+      "prerequisites": [],
+      "next_escalation_date": null,
+      "events": [
+        {
+          "event_id": "ev_y1_port",
+          "date": "2026-06-18",
+          "summary": "Port labor settlement ends slowdown.",
+          "origin": "player_action",
+          "caused_by_event_id": null
+        },
+        {
+          "event_id": "ev_y2_treaty",
+          "date": "2027-04-11",
+          "summary": "Bilateral energy transit treaty ratified.",
+          "origin": "causal",
+          "caused_by_event_id": "ev_y1_port"
+        },
+        {
+          "event_id": "ev_y3_election",
+          "date": "2028-03-19",
+          "summary": "Scheduled general election transfers government to Labour-Highland coalition.",
+          "origin": "autonomous_actor",
+          "caused_by_event_id": "ev_y2_treaty"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session Setup & Character Creation"
+  short_description: "Create characters, pick countries/dates, initialize campaigns"
+  default_prompt: "Use $sim-session-setup to create a character and initialize a new Polis campaign."

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "org_caldera_navy",
+  "name": "Caldera Coastal Fleet Command",
+  "actor_type": "military_command",
+  "country_id": "CALDERA",
+  "leader_id": "char_cal_pres",
+  "institutional_character": "Assertive regional patrol command",
+  "short_term_objectives": [
+    "Escort seismic survey vessel in disputed Cape Corvo block"
+  ],
+  "long_term_strategy": "Establish de facto drilling presence before arbitration",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_org_caldera_navy_1",
+      "goal": "Escort seismic survey vessel in disputed Cape Corvo block",
+      "status": "active",
+      "started_date": "2026-02-03",
+      "next_review_date": "2026-02-07"
+    }
+  ]
+}

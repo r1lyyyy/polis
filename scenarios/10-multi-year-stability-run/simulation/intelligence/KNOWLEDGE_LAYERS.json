@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact_2028_turnover",
+      "created_date": "2028-03-19",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "Labour Federation and Highland Autonomy formed a 92-seat majority cabinet on 4 April 2028.",
+      "publicly_known": true,
+      "classification": "public",
+      "source_event_id": "ev_y3_election",
+      "confidence": 1.0
+    }
+  ],
+  "actor_knowledge": {
+    "party_labour_federation": [
+      "fact_2028_turnover"
+    ]
+  },
+  "player_known_ids": [
+    "fact_2028_turnover"
+  ],
+  "player_beliefs": [
+    {
+      "fact_id": "fact_2028_turnover",
+      "acquired_date": "2028-03-19",
+      "channel": "Electoral Commission certification",
+      "player_confidence": "confirmed"
+    }
+  ]
+}

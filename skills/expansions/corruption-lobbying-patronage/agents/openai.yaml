@@ -1,0 +1,4 @@
+interface:
+  display_name: "Corruption, Lobbying & Patronage Engine"
+  short_description: "Model donors, lobbying, oligarchs, patronage and anti-graft"
+  default_prompt: "Use $corruption-lobbying-patronage to resolve lobbying, donor leverage, procurement rigging, patronage networks, and anti-corruption blowback."

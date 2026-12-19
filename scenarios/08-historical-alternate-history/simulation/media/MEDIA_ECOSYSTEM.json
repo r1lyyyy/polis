@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "outlets": [
+    {
+      "id": "out_vossische",
+      "name": "Vossische Zeitung",
+      "country_id": "DEU_WEIMAR",
+      "medium": "newspaper",
+      "ownership": "Ullstein Verlag",
+      "editorial_stance": "liberal_republican",
+      "credibility": 81,
+      "reach_pct": 22,
+      "beat_journalists": [
+        "Ernst Feder"
+      ]
+    },
+    {
+      "id": "out_vorwaerts",
+      "name": "Vorwärts",
+      "country_id": "DEU_WEIMAR",
+      "medium": "newspaper",
+      "ownership": "SPD",
+      "editorial_stance": "social_democratic",
+      "credibility": 70,
+      "reach_pct": 26,
+      "beat_journalists": [
+        "Friedrich Stampfer"
+      ]
+    },
+    {
+      "id": "out_lokalanzeiger",
+      "name": "Berliner Lokal-Anzeiger",
+      "country_id": "DEU_WEIMAR",
+      "medium": "newspaper",
+      "ownership": "Hugenberg Concern",
+      "editorial_stance": "nationalist_right",
+      "credibility": 58,
+      "reach_pct": 29,
+      "beat_journalists": [
+        "Otto Kriegk"
+      ]
+    },
+    {
+      "id": "out_rrg",
+      "name": "Reichs-Rundfunk-Gesellschaft",
+      "country_id": "DEU_WEIMAR",
+      "medium": "radio",
+      "ownership": "State-supervised public radio",
+      "editorial_stance": "official_neutral",
+      "credibility": 74,
+      "reach_pct": 44,
+      "beat_journalists": []
+    }
+  ],
+  "platforms": [],
+  "active_stories": [
+    {
+      "story_id": "st_w1",
+      "date": "1929-10-29",
+      "outlet_id": "out_vossische",
+      "headline": "New York exchange plunges as Berlin banks review short-term dollar lines",
+      "framing": "Credit exposure and Reichsbank liquidity",
+      "epistemic_accuracy": "verified_fact",
+      "underlying_event_id": "ev_black_tuesday",
+      "public_impact": 74
+    },
+    {
+      "story_id": "st_w2",
+      "date": "1929-10-29",
+      "outlet_id": "out_vorwaerts",
+      "headline": "Grand Coalition faces winter unemployment fund deficit",
+      "framing": "Defense of statutory worker insurance",
+      "epistemic_accuracy": "verified_fact",
+      "underlying_event_id": "ev_black_tuesday",
+      "public_impact": 65
+    }
+  ],
+  "public_narratives": [
+    {
+      "narrative_id": "nar_w1",
+      "country_id": "DEU_WEIMAR",
+      "belief_summary": "American credit recalls threaten factory payrolls across Prussia and Saxony.",
+      "belief_penetration_pct": 61,
+      "aligned_with_truth": true
+    }
+  ]
+}

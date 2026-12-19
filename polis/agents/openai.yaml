@@ -1,0 +1,4 @@
+interface:
+  display_name: "Polis"
+  short_description: "Route political simulation turns to the right engine skills"
+  default_prompt: "Use $polis to load the minimal simulation engines and execute this political roleplay turn."

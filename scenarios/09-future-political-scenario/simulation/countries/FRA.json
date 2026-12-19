@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "id": "FRA",
+  "name": "France",
+  "capital": "Paris",
+  "population": 68200000,
+  "regime_type": "semi_presidential_republic",
+  "constitution": {
+    "type": "codified_republican",
+    "term_years": 4,
+    "judicial_independence": 70,
+    "emergency_powers_active": false,
+    "federal_structure": "unitary"
+  },
+  "executive": {
+    "head_of_state_id": "char_fra_pres",
+    "head_of_government_id": "char_fra_pm",
+    "ruling_coalition_party_ids": [
+      "party_fra_gov"
+    ],
+    "cabinet": [
+      {
+        "portfolio": "Head of Government",
+        "character_id": "char_fra_pm",
+        "party_id": "party_fra_gov",
+        "appointed_date": "2032-05-20"
+      }
+    ],
+    "political_capital": 54,
+    "legitimacy": 74
+  },
+  "legislature": {
+    "name": "National Assembly",
+    "electoral_system": "pr_dhondt",
+    "total_seats": 200,
+    "majority_threshold": 101,
+    "next_election_date": "2037-05-01",
+    "seats_by_party": {
+      "party_fra_gov": 108,
+      "party_fra_opp": 92
+    }
+  },
+  "economy": {
+    "currency": "EUR",
+    "gdp_usd_billions": 3130.0,
+    "gdp_growth_pct": 1.6,
+    "inflation_pct": 2.2,
+    "unemployment_pct": 7.4,
+    "policy_interest_rate_pct": 4.0,
+    "budget_revenue_billions": 1126.8,
+    "budget_expenditure_billions": 1220.7,
+    "debt_to_gdp_pct": 112.0,
+    "gini_index": 34.0,
+    "energy_import_dependency_pct": 42.0
+  },
+  "military": {
+    "active_personnel": 48000,
+    "reserve_personnel": 25000,
+    "defense_budget_pct_gdp": 2.0,
+    "readiness": 70,
+    "nuclear_capable": false,
+    "doctrine": "Territorial defense and maritime patrol",
+    "alliances": [
+      "Atlantic Maritime Pact"
+    ]
+  },
+  "society": {
+    "institutional_trust": 52,
+    "polarization": 49,
+    "unrest_level": 26,
+    "press_freedom": 76,
+    "corruption_index": 33,
+    "active_protests": []
+  },
+  "regions": [
+    {
+      "id": "reg_fra_core",
+      "name": "Paris Region",
+      "autonomy_level": 30,
+      "loyalty_to_center": 80,
+      "unrest": 24
+    }
+  ]
+}

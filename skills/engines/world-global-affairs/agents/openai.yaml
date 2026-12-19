@@ -1,0 +1,4 @@
+interface:
+  display_name: "World & Global Affairs Engine"
+  short_description: "Track global geopolitics, foreign states, alliances and shocks"
+  default_prompt: "Use $world-global-affairs to update international state, foreign countries, and geopolitical spillover."

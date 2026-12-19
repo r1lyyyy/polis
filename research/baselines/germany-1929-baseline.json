@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "baseline_metadata": {
+    "country_id": "DEU_WEIMAR",
+    "snapshot_date": "1929-10-29",
+    "scenario_type": "historical",
+    "confidence": "high",
+    "sources": [
+      {
+        "source_id": "src_weimar_1928",
+        "title": "Reichstagswahl vom 20. Mai 1928 — Official Seat Distribution",
+        "publisher": "Historical Reichstag Archive / Weimar Constitutional Record",
+        "url": null,
+        "published_date": "1928-05-20",
+        "retrieved_date": "2026-12-19",
+        "confidence": "high",
+        "claims_supported": ["491 Reichstag seats: SPD 153, DNVP 73, Zentrum 61, KPD 54, DVP 45, DDP 25, WP 23, BVP 17, NSDAP 12, Others 28; Chancellor Hermann Müller (SPD) Grand Coalition; President Paul von Hindenburg"]
+      }
+    ],
+    "known_uncertainties": [
+      "Daily Reichsmark liquidity and municipal unemployment figures varied across Prussian and Bavarian districts in late October 1929; figures reflect late-1929 annualized baseline estimates prior to the 1930-1932 collapse."
+    ]
+  },
+  "country": {
+    "schema_version": 1,
+    "id": "DEU_WEIMAR",
+    "name": "German Reich (Weimar Republic)",
+    "capital": "Berlin",
+    "population": 64700000,
+    "regime_type": "semi_presidential_republic",
+    "constitution": {
+      "type": "weimar_constitution_1919_article_48",
+      "term_years": 4,
+      "judicial_independence": 62,
+      "emergency_powers_active": false,
+      "federal_structure": "federal"
+    },
+    "executive": {
+      "head_of_state_id": "char_hindenburg",
+      "head_of_government_id": "char_hermann_muller",
+      "ruling_coalition_party_ids": ["party_spd", "party_zentrum", "party_dvp", "party_ddp", "party_bvp"],
+      "cabinet": [
+        { "portfolio": "Reich Chancellor", "character_id": "char_hermann_muller", "party_id": "party_spd", "appointed_date": "1928-06-28" },
+        { "portfolio": "Finance Minister", "character_id": "char_rudolf_hilferding", "party_id": "party_spd", "appointed_date": "1928-06-28" },
+        { "portfolio": "Acting Foreign Minister", "character_id": "char_julius_curtius", "party_id": "party_dvp", "appointed_date": "1929-10-04" },
+        { "portfolio": "Interior Minister", "character_id": "char_carl_severing", "party_id": "party_spd", "appointed_date": "1928-06-28" }
+      ],
+      "political_capital": 34,
+      "legitimacy": 58
+    },
+    "legislature": {
+      "name": "Reichstag",
+      "electoral_system": "pr_dhondt",
+      "total_seats": 491,
+      "majority_threshold": 246,
+      "next_election_date": "1932-05-20",
+      "seats_by_party": {
+        "party_spd": 153,
+        "party_dnvp": 73,
+        "party_zentrum": 61,
+        "party_kpd": 54,
+        "party_dvp": 45,
+        "party_ddp": 25,
+        "party_wp": 23,
+        "party_bvp": 17,
+        "party_nsdap": 12,
+        "party_regional_others": 28
+      }
+    },
+    "economy": {
+      "currency": "RM",
+      "gdp_usd_billions": 19.5,
+      "gdp_growth_pct": -0.4,
+      "inflation_pct": 1.5,
+      "unemployment_pct": 8.5,
+      "policy_interest_rate_pct": 7.5,
+      "budget_revenue_billions": 2.4,
+      "budget_expenditure_billions": 2.75,
+      "debt_to_gdp_pct": 38.0,
+      "gini_index": 41.0,
+      "energy_import_dependency_pct": 18.0
+    },
+    "military": {
+      "active_personnel": 100000,
+      "reserve_personnel": 0,
+      "defense_budget_pct_gdp": 1.0,
+      "readiness": 68,
+      "nuclear_capable": false,
+      "doctrine": "Versailles-capped professional Reichswehr cadre",
+      "alliances": ["League of Nations"]
+    },
+    "society": {
+      "institutional_trust": 42,
+      "polarization": 76,
+      "unrest_level": 54,
+      "press_freedom": 72,
+      "corruption_index": 38,
+      "active_protests": ["unemployment_insurance_dispute"]
+    },
+    "regions": [
+      { "id": "reg_prussia", "name": "Free State of Prussia", "autonomy_level": 62, "loyalty_to_center": 72, "unrest": 52 },
+      { "id": "reg_bavaria", "name": "Free State of Bavaria", "autonomy_level": 70, "loyalty_to_center": 55, "unrest": 48 },
+      { "id": "reg_saxony", "name": "Free State of Saxony", "autonomy_level": 60, "loyalty_to_center": 58, "unrest": 61 }
+    ]
+  }
+}

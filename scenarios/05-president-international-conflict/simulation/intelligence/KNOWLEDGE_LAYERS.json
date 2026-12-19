@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact_corvo_public",
+      "created_date": "2026-02-03",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "Two Calderan corvettes entered the disputed Cape Corvo seabed zone at 04:10 UTC.",
+      "publicly_known": true,
+      "classification": "public",
+      "source_event_id": "ev_corvo_incursion",
+      "confidence": 1.0
+    },
+    {
+      "fact_id": "fact_moya_domestic",
+      "created_date": "2026-02-03",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "President Moya ordered the survey primarily to distract from a Calderan municipal budget strike and will back down if facing coordinated shipping sanctions.",
+      "publicly_known": false,
+      "classification": "top_secret",
+      "source_event_id": "ev_corvo_incursion",
+      "confidence": 0.72
+    }
+  ],
+  "actor_knowledge": {
+    "org_caldera_navy": [
+      "fact_corvo_public",
+      "fact_moya_domestic"
+    ]
+  },
+  "player_known_ids": [
+    "fact_corvo_public"
+  ],
+  "player_beliefs": [
+    {
+      "fact_id": "fact_corvo_public",
+      "acquired_date": "2026-02-03",
+      "channel": "Defense Staff sitrep",
+      "player_confidence": "confirmed"
+    }
+  ]
+}

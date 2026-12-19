@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "org_coventry_chamber",
+  "name": "Coventry Automotive Suppliers Forum",
+  "actor_type": "corporation",
+  "country_id": "UK",
+  "leader_id": null,
+  "institutional_character": "Regional mid-market manufacturing lobby",
+  "short_term_objectives": [
+    "Secure grid connection subsidies for battery plants"
+  ],
+  "long_term_strategy": "Keep regional industrial electricity competitive",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_org_coventry_chamber_1",
+      "goal": "Secure grid connection subsidies for battery plants",
+      "status": "active",
+      "started_date": "2025-09-10",
+      "next_review_date": "2025-09-24"
+    }
+  ]
+}

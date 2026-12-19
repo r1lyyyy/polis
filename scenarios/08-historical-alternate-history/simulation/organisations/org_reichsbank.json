@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "org_reichsbank",
+  "name": "Reichsbank Directorate",
+  "actor_type": "government_department",
+  "country_id": "DEU_WEIMAR",
+  "leader_id": null,
+  "institutional_character": "Gold-standard orthodox central bank",
+  "short_term_objectives": [
+    "Defend Reichsmark gold parity after Wall Street credit freeze"
+  ],
+  "long_term_strategy": "Prevent inflation revival at all fiscal cost",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_org_reichsbank_1",
+      "goal": "Defend Reichsmark gold parity after Wall Street credit freeze",
+      "status": "active",
+      "started_date": "1929-10-29",
+      "next_review_date": "1929-11-12"
+    }
+  ]
+}

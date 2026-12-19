@@ -1,0 +1,538 @@
+{
+  "schema_version": 1,
+  "last_verified": "2026-12-19",
+  "description": "Editable, research-backed database of overused LLM-generated character names, surnames, fictional organisations, political parties, news outlets, and place names.",
+  "entries": [
+    {
+      "entry": "Elara",
+      "category": "character_first_name",
+      "reason": "Single most statistically over-represented AI-generated female protagonist name across frontier LLMs.",
+      "source": "Sam Paech (slop-forensics / EQ-Bench); cross-platform AI fiction frequency analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real historical or living public figure specifically verified in research/SOURCES.json"]
+    },
+    {
+      "entry": "Elias",
+      "category": "character_first_name",
+      "reason": "Heavily over-indexed male default in LLM creative writing, especially paired with 'Thorne' or 'Vance'.",
+      "source": "Sam Paech (slop-forensics); viral 'Elias Thorne' cross-model trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real historical figures (e.g., Elias Canetti, Elias Howe) or user-chosen player character name"]
+    },
+    {
+      "entry": "Aurelia",
+      "category": "character_first_name",
+      "reason": "High-frequency melodic Greco-Roman LLM default name for both characters and fictional states.",
+      "source": "LLM naming frequency studies; community AI-writing corpus audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Ancient Roman historical figures or established real-world geographical names"]
+    },
+    {
+      "entry": "Lyra",
+      "category": "character_first_name",
+      "reason": "Top-tier overused AI creative-writing female first name.",
+      "source": "Sam Paech (slop-forensics); LLM creative writing audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real historical or living individuals (e.g., Lyra McKee)"]
+    },
+    {
+      "entry": "Seraphina",
+      "category": "character_first_name",
+      "reason": "Overly ornate romanticized AI default name rarely grounded in realistic modern political settings.",
+      "source": "LLM creative-writing naming distribution critiques",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified historical figure"]
+    },
+    {
+      "entry": "Kael",
+      "category": "character_first_name",
+      "reason": "Signature AI fantasy/YA male name clustering around stark vowel pairs.",
+      "source": "AI Name Meta community corpus audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["User-specified player character name"]
+    },
+    {
+      "entry": "Silas",
+      "category": "character_first_name",
+      "reason": "Statistically over-represented LLM default for mysterious mentors, fixers, and villains.",
+      "source": "Sam Paech (slop-forensics / EQ-Bench)",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Verified historical or real modern figure; allowed at most once only if culturally grounded"]
+    },
+    {
+      "entry": "Lucien",
+      "category": "character_first_name",
+      "reason": "Overused LLM shorthand for aristocratic or manipulative antagonists.",
+      "source": "LLM creative-writing naming critiques",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Authentic Francophone historical or contemporary figures (e.g., Lucien Bouchard)"]
+    },
+    {
+      "entry": "Alistair",
+      "category": "character_first_name",
+      "reason": "Default LLM name for British politicians, aristocrats, and diplomats.",
+      "source": "LLM character-name clustering analyses",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Real UK/Scottish politicians (e.g., Alistair Darling, Alistair Carmichael)"]
+    },
+    {
+      "entry": "Soren",
+      "category": "character_first_name",
+      "reason": "Heavily recycled LLM name for stoic or brooding characters outside genuine Nordic contexts.",
+      "source": "AI Name Meta creative-writing audits",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Authentic Danish/Norwegian/Swedish characters (Søren) in Nordic scenarios"]
+    },
+    {
+      "entry": "Aris",
+      "category": "character_first_name",
+      "reason": "Viral LLM placeholder name (notably 'Dr. Aris Thorne').",
+      "source": "Cross-model AI creative-writing frequency analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Authentic Greek citizens in Greek/Cypriot scenarios"]
+    },
+    {
+      "entry": "Elena",
+      "category": "character_first_name",
+      "reason": "One of the top statistical LLM defaults for female journalists, diplomats, and protagonists.",
+      "source": "AI Name Meta corpus observations across GPT/Claude/Gemini outputs",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Real historical/living figures (e.g., Elena Kagan) or culturally appropriate Spanish/Italian/Slavic/Romanian characters when not paired with a flagged surname"]
+    },
+    {
+      "entry": "Marcus",
+      "category": "character_first_name",
+      "reason": "Top LLM default for gritty mentors, political rivals, and generals.",
+      "source": "AI Name Meta corpus observations",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Real historical/living figures (e.g., Marcus Garvey, Marcus Rashford) or culturally normal usage not paired with flagged surnames"]
+    },
+    {
+      "entry": "Julian",
+      "category": "character_first_name",
+      "reason": "Over-indexed LLM default for sensitive intellectuals, diplomats, and rivals.",
+      "source": "AI Name Meta corpus observations",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Real figures (e.g., Julian Assange, Julian Castro) or non-cliché pairings"]
+    },
+    {
+      "entry": "Caspian",
+      "category": "character_first_name",
+      "reason": "Overused fantasy-adjacent LLM first name.",
+      "source": "LLM creative-writing naming critiques",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Geographic reference to the Caspian Sea"]
+    },
+    {
+      "entry": "Zephyr",
+      "category": "character_first_name",
+      "reason": "Clichéd LLM sci-fi/fantasy default name.",
+      "source": "LLM creative-writing naming critiques",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Meteorological or historical trademark context"]
+    },
+    {
+      "entry": "Valen",
+      "category": "character_first_name",
+      "reason": "Frequent LLM fantasy/political-thriller placeholder name.",
+      "source": "AI Name Meta corpus observations",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified real individual"]
+    },
+    {
+      "entry": "Thorne",
+      "category": "surname",
+      "reason": "Flagship overused LLM surname across thrillers, politics, and fiction ('Elias Thorne', 'Aris Thorne').",
+      "source": "Sam Paech (slop-forensics); cross-model AI naming studies",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real historical or living people (e.g., Kip Thorne)"]
+    },
+    {
+      "entry": "Vance",
+      "category": "surname",
+      "reason": "Top LLM default surname for sharp-edged politicians, corporate executives, and generals.",
+      "source": "AI Name Meta corpus observations; creative-writing LLM audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real historical or living public figures (e.g., Cyrus Vance, JD Vance)"]
+    },
+    {
+      "entry": "Blackwood",
+      "category": "surname",
+      "reason": "Heavily recycled neo-Victorian LLM surname and town name.",
+      "source": "LLM naming frequency critiques",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real historical figures or actual towns (e.g., Blackwood, South Australia / Wales)"]
+    },
+    {
+      "entry": "Mercer",
+      "category": "surname",
+      "reason": "Overused LLM corporate-thriller and political-fixer surname.",
+      "source": "AI Name Meta corpus observations",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real historical or living figures (e.g., Johnny Mercer)"]
+    },
+    {
+      "entry": "Voss",
+      "category": "surname",
+      "reason": "Hard-consonant LLM default surname for ruthless executives, spymasters, and ministers.",
+      "source": "AI Name Meta corpus observations",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Authentic German/Dutch historical figures (e.g., Richard Voss)"]
+    },
+    {
+      "entry": "Sterling",
+      "category": "surname",
+      "reason": "LLM shorthand surname for wealthy tycoons, aristocrats, and polished politicians.",
+      "source": "AI Name Meta corpus observations",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Pound sterling currency references or real individuals"]
+    },
+    {
+      "entry": "Ashworth",
+      "category": "surname",
+      "reason": "Recycled pseudo-British LLM surname.",
+      "source": "LLM creative-writing trope catalogs",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Real UK figures (e.g., Jonathan Ashworth)"]
+    },
+    {
+      "entry": "Sinclair",
+      "category": "surname",
+      "reason": "Overused LLM surname for media moguls, politicians, and wealthy dynasties.",
+      "source": "LLM creative-writing trope catalogs",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Real individuals or organisations (e.g., Upton Sinclair, Sinclair Broadcast Group)"]
+    },
+    {
+      "entry": "Hawthorne",
+      "category": "surname",
+      "reason": "Over-indexed literary/aristocratic LLM surname.",
+      "source": "LLM creative-writing trope catalogs",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Real historical people or places (e.g., Nathaniel Hawthorne, Hawthorn)"]
+    },
+    {
+      "entry": "OmniCorp",
+      "category": "organisation_name",
+      "reason": "Generic cyberpunk/thriller megacorporation cliché.",
+      "source": "LLM fictional-corporation trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Global Dynamics",
+      "category": "organisation_name",
+      "reason": "Generic LLM placeholder corporation/think-tank name.",
+      "source": "LLM fictional-organisation analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Apex Industries",
+      "category": "organisation_name",
+      "reason": "Overused 'Apex + generic corporate noun' AI trope.",
+      "source": "LLM fictional-organisation analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified real company in baseline sources"]
+    },
+    {
+      "entry": "Apex Consortium",
+      "category": "organisation_name",
+      "reason": "Generic AI corporate-syndicate cliché.",
+      "source": "LLM political worldbuilding trope audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Meridian Group",
+      "category": "organisation_name",
+      "reason": "High-frequency LLM name for shadowy consultancies, defense contractors, and lobbies.",
+      "source": "LLM fictional-organisation analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified real entity"]
+    },
+    {
+      "entry": "Aether Dynamics",
+      "category": "organisation_name",
+      "reason": "Generic pseudo-scientific LLM company name.",
+      "source": "LLM fictional-organisation analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Helix Labs",
+      "category": "organisation_name",
+      "reason": "Overused AI biotech/research-front cliché.",
+      "source": "LLM fictional-organisation analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified real entity"]
+    },
+    {
+      "entry": "Chronos Corporation",
+      "category": "organisation_name",
+      "reason": "Clichéd Greek-mythology corporate placeholder.",
+      "source": "LLM fictional-organisation analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Vanguard Initiative",
+      "category": "organisation_name",
+      "reason": "Generic AI shadowy think-tank or covert-ops front name.",
+      "source": "LLM thriller and worldbuilding trope catalogs",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Project Aegis",
+      "category": "organisation_name",
+      "reason": "Overused AI code name for defense/intelligence programs.",
+      "source": "LLM thriller and worldbuilding trope catalogs",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real US Navy Aegis Combat System"]
+    },
+    {
+      "entry": "Veritas Institute",
+      "category": "organisation_name",
+      "reason": "Over-the-nose Latin placeholder name for think tanks and media watchdogs.",
+      "source": "AI worldbuilding cliché reviews",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified real institution"]
+    },
+    {
+      "entry": "New Dawn",
+      "category": "political_party_name",
+      "reason": "Quintessential empty-signifier AI political party/movement name ('New Dawn Party', 'New Dawn Movement').",
+      "source": "AI political worldbuilding trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified real-world historical party"]
+    },
+    {
+      "entry": "New Horizon",
+      "category": "political_party_name",
+      "reason": "Generic messianic-optimist LLM party placeholder.",
+      "source": "AI political worldbuilding trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified real-world party"]
+    },
+    {
+      "entry": "People's Alliance",
+      "category": "political_party_name",
+      "reason": "Default LLM generic populist/coalition party name lacking regional or ideological specificity.",
+      "source": "AI political worldbuilding trope analyses",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Real-world established coalitions (e.g., Turkey's Cumhur İttifakı / People's Alliance, Sri Lanka's People's Alliance)"]
+    },
+    {
+      "entry": "United Front",
+      "category": "political_party_name",
+      "reason": "Generic LLM catch-all coalition/movement label when invented from scratch.",
+      "source": "AI political worldbuilding trope analyses",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Real historical or existing coalitions (e.g., Chinese United Front, 1930s Popular/United Fronts)"]
+    },
+    {
+      "entry": "Progressive Vanguard",
+      "category": "political_party_name",
+      "reason": "Artificial LLM mashup of generic political adjectives.",
+      "source": "AI political worldbuilding trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Ascendant Future",
+      "category": "political_party_name",
+      "reason": "Generic glossy-dystopian AI party cliché.",
+      "source": "AI political worldbuilding trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Crimson Directorate",
+      "category": "political_party_name",
+      "reason": "Color-coded authoritarian AI faction cliché.",
+      "source": "AI political worldbuilding trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Concordia Party",
+      "category": "political_party_name",
+      "reason": "Generic pseudo-Latin centrist party placeholder.",
+      "source": "AI political worldbuilding trope analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified real historical entity"]
+    },
+    {
+      "entry": "National Renewal Front",
+      "category": "political_party_name",
+      "reason": "Over-recycled generic LLM nationalist party name.",
+      "source": "AI political simulation prompt audits",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Verified real-world party with exact translation"]
+    },
+    {
+      "entry": "The Daily Sentinel",
+      "category": "media_outlet_name",
+      "reason": "Most overused pulp/AI fictional newspaper name.",
+      "source": "Fictional journalism & AI writing cliché analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real local newspapers (e.g., Grand Junction Daily Sentinel) when set in that actual city"]
+    },
+    {
+      "entry": "The Global Herald",
+      "category": "media_outlet_name",
+      "reason": "Generic authority-noun AI newspaper placeholder.",
+      "source": "Fictional journalism & AI writing cliché analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "The Truth Seeker",
+      "category": "media_outlet_name",
+      "reason": "On-the-nose AI investigative outlet cliché.",
+      "source": "Fictional journalism & AI writing cliché analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["19th-century US periodical The Truth Seeker in exact historical context"]
+    },
+    {
+      "entry": "The Daily Clarion",
+      "category": "media_outlet_name",
+      "reason": "Heavily recycled LLM default for traditional print dailies.",
+      "source": "Fictional journalism & AI writing cliché analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified real local newspaper"]
+    },
+    {
+      "entry": "The Daily Chronicle",
+      "category": "media_outlet_name",
+      "reason": "Generic AI default newspaper name when not referencing an actual historical paper.",
+      "source": "Fictional journalism & AI writing cliché analyses",
+      "severity": "medium",
+      "policy": "discouraged",
+      "exceptions": ["Historical British Daily Chronicle (1872-1930) or real regional dailies"]
+    },
+    {
+      "entry": "Ravenhollow",
+      "category": "place_name",
+      "reason": "Classic AI gloomy compound town-name cliché ('Hollow/Brook/Wood' formula).",
+      "source": "LLM fictional-setting frequency analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Oakhaven",
+      "category": "place_name",
+      "reason": "Top AI pastoral compound town-name cliché.",
+      "source": "LLM fictional-setting frequency analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Verified real locality"]
+    },
+    {
+      "entry": "Willow Creek",
+      "category": "place_name",
+      "reason": "Heavily recycled AI small-town setting default.",
+      "source": "LLM fictional-setting frequency analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real US/Canadian towns explicitly placed on an actual map"]
+    },
+    {
+      "entry": "Whispering Pines",
+      "category": "place_name",
+      "reason": "Clichéd AI mystery/coastal town name.",
+      "source": "LLM fictional-setting frequency analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["Real municipality (Whispering Pines, North Carolina)"]
+    },
+    {
+      "entry": "Neo-Veridia",
+      "category": "place_name",
+      "reason": "Generic LLM futuristic/sci-fi city cliché.",
+      "source": "LLM fictional-setting frequency analyses",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Aethelgard",
+      "category": "place_name",
+      "reason": "Over-indexed pseudo-medieval/AI nation name.",
+      "source": "Sam Paech (slop-forensics); AI worldbuilding audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Valoria",
+      "category": "place_name",
+      "reason": "Generic high-frequency AI fictional country name.",
+      "source": "AI geopolitical roleplay cliché audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    },
+    {
+      "entry": "Eldoria",
+      "category": "place_name",
+      "reason": "Top LLM default fantasy/fictional nation name.",
+      "source": "AI worldbuilding frequency audits",
+      "severity": "high",
+      "policy": "prohibited",
+      "exceptions": ["None"]
+    }
+  ]
+}

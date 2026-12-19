@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "org_salina_port_auth",
+  "name": "Puerto Salina Port Authority",
+  "actor_type": "government_department",
+  "country_id": "MONTALVO",
+  "leader_id": null,
+  "institutional_character": "Defensive maritime procurement board",
+  "short_term_objectives": [
+    "Close Pier Nine crane concession before court audit"
+  ],
+  "long_term_strategy": "Protect executive discretion over port tenders",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_org_salina_port_auth_1",
+      "goal": "Close Pier Nine crane concession before court audit",
+      "status": "active",
+      "started_date": "2026-01-15",
+      "next_review_date": "2026-01-25"
+    }
+  ]
+}

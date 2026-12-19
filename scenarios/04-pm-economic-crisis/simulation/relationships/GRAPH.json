@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "from": "char_keir_starmer",
+      "to": "char_rachel_reeves",
+      "trust": 74,
+      "warmth": 58,
+      "leverage": 65
+    }
+  ]
+}

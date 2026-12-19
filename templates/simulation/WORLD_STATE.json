@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "campaign_id": "template-campaign",
+  "campaign_name": "Uninitialized Campaign Template",
+  "scenario_type": "contemporary",
+  "start_date": "2026-01-01",
+  "current_date": "2026-01-01",
+  "tick_day": 0,
+  "paused": false,
+  "time_speed": "daily",
+  "player_character_id": "char_player",
+  "focus_country_id": "TEMPLATE",
+  "countries": {},
+  "bilateral_relations": [],
+  "active_conflicts": [],
+  "scheduled_deadlines": [],
+  "global_indicators": {
+    "oil_usd_per_barrel": 75.0,
+    "global_growth_pct": 2.8,
+    "global_tension_index": 50.0,
+    "commodity_index": 100.0,
+    "climate_anomaly_c": 1.3
+  },
+  "divergence_log": []
+}

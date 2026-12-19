@@ -1,0 +1,65 @@
+name: Deploy Polis GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'polis/**'
+      - 'skills/**'
+      - 'scenarios/**'
+      - 'research/**'
+      - 'schemas/**'
+      - 'docs/**'
+      - 'README.md'
+      - 'ARCHITECTURE.md'
+      - 'ROADMAP.md'
+      - 'scripts/generate-site.py'
+      - 'scripts/check-site.py'
+      - 'scripts/site/**'
+      - '.claude-plugin/marketplace.json'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build site
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Generate static site from skills and scenarios
+        run: python3 scripts/generate-site.py --clean --base-url "${{ steps.pages.outputs.base_url }}"
+
+      - name: Check generated pages and links
+        run: python3 scripts/check-site.py _site --base-url "${{ steps.pages.outputs.base_url }}"
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

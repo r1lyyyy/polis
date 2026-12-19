@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://polis.local/schemas/event_chain.schema.json",
+  "title": "Polis Active Event Chains",
+  "type": "object",
+  "required": ["schema_version", "chains"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "chains": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["chain_id", "title", "category", "status", "started_date", "current_stage", "severity", "involved_countries", "events"],
+        "properties": {
+          "chain_id": { "type": "string" },
+          "title": { "type": "string" },
+          "category": {
+            "type": "string",
+            "enum": [
+              "political_scandal",
+              "constitutional_crisis",
+              "economic_shock",
+              "natural_disaster",
+              "pandemic",
+              "industrial_accident",
+              "infrastructure_failure",
+              "assassination",
+              "diplomatic_crisis",
+              "military_escalation",
+              "civil_unrest",
+              "succession_crisis",
+              "intelligence_leak"
+            ]
+          },
+          "status": { "type": "string", "enum": ["latent", "active", "escalating", "deescalating", "resolved"] },
+          "started_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "current_stage": { "type": "integer", "minimum": 1 },
+          "severity": { "type": "integer", "minimum": 1, "maximum": 5 },
+          "involved_countries": { "type": "array", "items": { "type": "string" } },
+          "prerequisites": { "type": "array", "items": { "type": "string" } },
+          "next_escalation_date": { "type": ["string", "null"] },
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["event_id", "date", "summary", "origin"],
+              "properties": {
+                "event_id": { "type": "string" },
+                "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+                "summary": { "type": "string" },
+                "origin": { "type": "string", "enum": ["causal", "autonomous_actor", "player_action", "stochastic", "historical_baseline", "cheat"] },
+                "caused_by_event_id": { "type": ["string", "null"] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

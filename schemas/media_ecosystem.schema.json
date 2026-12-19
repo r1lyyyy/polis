@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://polis.local/schemas/media_ecosystem.schema.json",
+  "title": "Polis Media and Information Ecosystem",
+  "type": "object",
+  "required": ["schema_version", "outlets", "platforms", "active_stories", "public_narratives"],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "outlets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "country_id", "medium", "ownership", "editorial_stance", "credibility", "reach_pct"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "country_id": { "type": "string" },
+          "medium": { "type": "string", "enum": ["newspaper", "tv_network", "radio", "digital_outlet", "wire_service", "state_broadcaster", "independent_journalist"] },
+          "ownership": { "type": "string" },
+          "editorial_stance": { "type": "string" },
+          "credibility": { "type": "number", "minimum": 0, "maximum": 100 },
+          "reach_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+          "beat_journalists": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "platforms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "reach_pct", "polarization_amplifier", "moderation_level"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "reach_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+          "polarization_amplifier": { "type": "number", "minimum": 0, "maximum": 100 },
+          "moderation_level": { "type": "string", "enum": ["state_censored", "strict", "moderate", "minimal", "none"] }
+        }
+      }
+    },
+    "active_stories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["story_id", "date", "outlet_id", "headline", "epistemic_accuracy", "underlying_event_id", "public_impact"],
+        "properties": {
+          "story_id": { "type": "string" },
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "outlet_id": { "type": "string" },
+          "headline": { "type": "string" },
+          "framing": { "type": "string" },
+          "epistemic_accuracy": { "type": "string", "enum": ["verified_fact", "partial_leak", "spun_interpretation", "unverified_rumor", "disinformation"] },
+          "underlying_event_id": { "type": ["string", "null"] },
+          "public_impact": { "type": "number", "minimum": 0, "maximum": 100 }
+        }
+      }
+    },
+    "public_narratives": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["narrative_id", "country_id", "belief_summary", "belief_penetration_pct", "aligned_with_truth"],
+        "properties": {
+          "narrative_id": { "type": "string" },
+          "country_id": { "type": "string" },
+          "belief_summary": { "type": "string" },
+          "belief_penetration_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+          "aligned_with_truth": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

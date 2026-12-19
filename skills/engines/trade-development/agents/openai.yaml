@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trade & Development Engine"
+  short_description: "Model trade flows, tariffs, sanctions, supply chains and FDI"
+  default_prompt: "Use $trade-development to resolve trade flows, supply-chain bottlenecks, tariffs, sanctions, FDI, and development finance."

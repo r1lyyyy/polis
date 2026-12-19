@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "from": "char_player",
+      "to": "char_graham_byrne",
+      "trust": 68,
+      "warmth": 60,
+      "leverage": 22
+    }
+  ]
+}

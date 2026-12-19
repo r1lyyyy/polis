@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crime, Justice & Policing Engine"
+  short_description: "Model police, courts, organized crime, prisons and borders"
+  default_prompt: "Use $crime-justice-policing to resolve policing, prosecutions, organized crime, prisons, surveillance, border control, and civil-liberties tradeoffs."

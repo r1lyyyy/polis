@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "from": "char_player",
+      "to": "char_tomas_ferreira",
+      "trust": 52,
+      "warmth": 30,
+      "leverage": 44
+    }
+  ]
+}

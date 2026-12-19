@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact_viana_open",
+      "created_date": "2026-03-09",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "Bilateral energy-and-tariff talks opened in Port Viana with a 10-day deadline.",
+      "publicly_known": true,
+      "classification": "public",
+      "source_event_id": "ev_viana_round1",
+      "confidence": 1.0
+    },
+    {
+      "fact_id": "fact_caldera_batna",
+      "created_date": "2026-03-09",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "Caldera's finance ministry will accept a 5-year phased agricultural tariff schedule rather than immediate zero duties, provided pipeline transit fees stay capped.",
+      "publicly_known": false,
+      "classification": "top_secret",
+      "source_event_id": "ev_viana_round1",
+      "confidence": 0.9
+    }
+  ],
+  "actor_knowledge": {
+    "org_caldera_mfa": [
+      "fact_viana_open",
+      "fact_caldera_batna"
+    ]
+  },
+  "player_known_ids": [
+    "fact_viana_open"
+  ],
+  "player_beliefs": [
+    {
+      "fact_id": "fact_viana_open",
+      "acquired_date": "2026-03-09",
+      "channel": "MFA instructions",
+      "player_confidence": "confirmed"
+    }
+  ]
+}

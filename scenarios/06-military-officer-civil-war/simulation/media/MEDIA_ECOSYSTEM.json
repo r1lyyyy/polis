@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "outlets": [
+    {
+      "id": "out_diario_salina",
+      "name": "Diario de Puerto Salina",
+      "country_id": "MONTALVO",
+      "medium": "newspaper",
+      "ownership": "Salina Print Cooperative",
+      "editorial_stance": "centre_left_investigative",
+      "credibility": 79,
+      "reach_pct": 34,
+      "beat_journalists": [
+        "Nuria Benitez"
+      ]
+    },
+    {
+      "id": "out_mercantil",
+      "name": "Boletin Mercantil",
+      "country_id": "MONTALVO",
+      "medium": "newspaper",
+      "ownership": "Alvarez Shipping & Credit",
+      "editorial_stance": "pro_business_right",
+      "credibility": 73,
+      "reach_pct": 26,
+      "beat_journalists": [
+        "Diego Roldan"
+      ]
+    },
+    {
+      "id": "out_rtm",
+      "name": "Radio Television Montalvo",
+      "country_id": "MONTALVO",
+      "medium": "state_broadcaster",
+      "ownership": "Public trust",
+      "editorial_stance": "public_broadcaster",
+      "credibility": 75,
+      "reach_pct": 59,
+      "beat_journalists": [
+        "Sofia Mendes"
+      ]
+    }
+  ],
+  "platforms": [
+    {
+      "id": "plat_net",
+      "name": "CivicNet",
+      "reach_pct": 52,
+      "polarization_amplifier": 68,
+      "moderation_level": "moderate"
+    }
+  ],
+  "active_stories": [
+    {
+      "story_id": "st_m1",
+      "date": "2026-05-18",
+      "outlet_id": "out_diario_salina",
+      "headline": "Red Cross requests 48-hour humanitarian corridor along Route 7",
+      "framing": "Public accountability and port workers",
+      "epistemic_accuracy": "verified_fact",
+      "underlying_event_id": "ev_route7_clash",
+      "public_impact": 64
+    },
+    {
+      "story_id": "st_m2",
+      "date": "2026-05-18",
+      "outlet_id": "out_mercantil",
+      "headline": "Interior Ministry orders curfew expansion in three highland towns",
+      "framing": "Shipping turnaround and investor confidence",
+      "epistemic_accuracy": "spun_interpretation",
+      "underlying_event_id": "ev_route7_clash",
+      "public_impact": 51
+    }
+  ],
+  "public_narratives": [
+    {
+      "narrative_id": "nar_m1",
+      "country_id": "MONTALVO",
+      "belief_summary": "Port privatization contracts benefited insiders at the expense of coastal tariffs.",
+      "belief_penetration_pct": 54,
+      "aligned_with_truth": true
+    }
+  ]
+}

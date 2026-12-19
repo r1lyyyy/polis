@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "char_player",
+  "name": "Hannah Kowalski",
+  "is_player": true,
+  "alive": true,
+  "birth_date": "1989-04-12",
+  "death_date": null,
+  "nationality": "British",
+  "current_location": {
+    "country_id": "UK",
+    "city": "Manchester"
+  },
+  "role": {
+    "category": "citizen",
+    "title": "Rail Union Branch Clerk",
+    "institution_id": "org_northern_rail_branch",
+    "party_id": null,
+    "clearance_level": "public"
+  },
+  "ideology": {
+    "summary": "Labour-leaning civic pragmatist",
+    "economic_axis": -28,
+    "institutional_axis": 35
+  },
+  "personality": {
+    "traits": [
+      "pragmatic",
+      "stubborn",
+      "detail-oriented"
+    ],
+    "ambitions": [
+      "protect local livelihoods",
+      "build lasting credibility"
+    ],
+    "strengths": [
+      "budget literacy",
+      "calm under questioning"
+    ],
+    "weaknesses": [
+      "impatient with party committees"
+    ]
+  },
+  "voice_profile": {
+    "register": "plainspoken",
+    "cadence": "short practical sentences",
+    "verbal_habits": [
+      "cites concrete costs before slogans"
+    ]
+  },
+  "reputation": {
+    "public_recognition": 18,
+    "credibility": 64,
+    "integrity_perception": 66
+  },
+  "finances": {
+    "currency": "GBP",
+    "liquid_assets": 24000,
+    "annual_income": 46000,
+    "debts": 8000
+  },
+  "personal_circumstances": {
+    "family": [
+      "sister in regional transit"
+    ],
+    "obligations": [
+      "monthly mortgage"
+    ],
+    "stress_load": 38
+  },
+  "memory_log": []
+}

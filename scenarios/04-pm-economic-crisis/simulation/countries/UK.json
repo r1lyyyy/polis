@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "id": "UK",
+  "name": "United Kingdom",
+  "capital": "London",
+  "population": 68350000,
+  "regime_type": "constitutional_monarchy",
+  "constitution": {
+    "type": "uncodified_parliamentary_sovereignty",
+    "term_years": 5,
+    "judicial_independence": 86,
+    "emergency_powers_active": false,
+    "federal_structure": "devolved"
+  },
+  "executive": {
+    "head_of_state_id": "char_king_charles_iii",
+    "head_of_government_id": "char_keir_starmer",
+    "ruling_coalition_party_ids": [
+      "party_labour"
+    ],
+    "cabinet": [
+      {
+        "portfolio": "Prime Minister",
+        "character_id": "char_keir_starmer",
+        "party_id": "party_labour",
+        "appointed_date": "2024-07-05"
+      },
+      {
+        "portfolio": "Chancellor of the Exchequer",
+        "character_id": "char_rachel_reeves",
+        "party_id": "party_labour",
+        "appointed_date": "2024-07-05"
+      },
+      {
+        "portfolio": "Foreign Secretary",
+        "character_id": "char_david_lammy",
+        "party_id": "party_labour",
+        "appointed_date": "2024-07-05"
+      },
+      {
+        "portfolio": "Home Secretary",
+        "character_id": "char_yvette_cooper",
+        "party_id": "party_labour",
+        "appointed_date": "2024-07-05"
+      }
+    ],
+    "political_capital": 33,
+    "legitimacy": 78
+  },
+  "legislature": {
+    "name": "House of Commons",
+    "electoral_system": "fptp",
+    "total_seats": 650,
+    "majority_threshold": 326,
+    "next_election_date": "2029-08-15",
+    "seats_by_party": {
+      "party_labour": 411,
+      "party_conservative": 121,
+      "party_libdem": 72,
+      "party_snp": 9,
+      "party_sinn_fein": 7,
+      "party_reform_uk": 5,
+      "party_dup": 5,
+      "party_green": 4,
+      "party_plaid_cymru": 4,
+      "party_others_and_speaker": 12
+    }
+  },
+  "economy": {
+    "currency": "GBP",
+    "gdp_usd_billions": 3590.0,
+    "gdp_growth_pct": 1.3,
+    "inflation_pct": 5.4,
+    "unemployment_pct": 5.1,
+    "policy_interest_rate_pct": 5.25,
+    "budget_revenue_billions": 1410.0,
+    "budget_expenditure_billions": 1665.0,
+    "debt_to_gdp_pct": 101.2,
+    "gini_index": 35.1,
+    "energy_import_dependency_pct": 38.0
+  },
+  "military": {
+    "active_personnel": 138000,
+    "reserve_personnel": 32000,
+    "defense_budget_pct_gdp": 2.3,
+    "readiness": 71,
+    "nuclear_capable": true,
+    "doctrine": "NATO expeditionary & continuous at-sea nuclear deterrence",
+    "alliances": [
+      "NATO",
+      "AUKUS",
+      "Five Eyes"
+    ]
+  },
+  "society": {
+    "institutional_trust": 41,
+    "polarization": 56,
+    "unrest_level": 28,
+    "press_freedom": 79,
+    "corruption_index": 24,
+    "active_protests": []
+  },
+  "regions": [
+    {
+      "id": "reg_england",
+      "name": "England",
+      "autonomy_level": 25,
+      "loyalty_to_center": 84,
+      "unrest": 29
+    },
+    {
+      "id": "reg_scotland",
+      "name": "Scotland",
+      "autonomy_level": 68,
+      "loyalty_to_center": 61,
+      "unrest": 24
+    },
+    {
+      "id": "reg_wales",
+      "name": "Wales",
+      "autonomy_level": 58,
+      "loyalty_to_center": 76,
+      "unrest": 25
+    },
+    {
+      "id": "reg_northern_ireland",
+      "name": "Northern Ireland",
+      "autonomy_level": 72,
+      "loyalty_to_center": 58,
+      "unrest": 34
+    }
+  ]
+}

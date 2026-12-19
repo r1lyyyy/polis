@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "campaign_id": "07-diplomat-treaty-negotiation",
+  "campaign_name": "The Salina-Viana Transit Accord",
+  "scenario_type": "fictional",
+  "start_date": "2026-03-09",
+  "current_date": "2026-03-09",
+  "tick_day": 0,
+  "paused": false,
+  "time_speed": "daily",
+  "player_character_id": "char_player",
+  "focus_country_id": "MONTALVO",
+  "countries": {
+    "MONTALVO": {
+      "id": "MONTALVO",
+      "name": "Republic of Montalvo",
+      "regime_type": "semi_presidential_republic",
+      "head_of_state_id": "char_tomas_ferreira",
+      "head_of_government_id": "char_ines_delgado",
+      "stability": 69.0,
+      "government_approval": 45.0,
+      "gdp_usd_billions": 246.5,
+      "inflation_pct": 4.1,
+      "unemployment_pct": 7.9,
+      "debt_to_gdp_pct": 84.5,
+      "detail_file": "countries/MONTALVO.json"
+    },
+    "CALDERA": {
+      "id": "CALDERA",
+      "name": "Republic of Caldera",
+      "regime_type": "presidential_republic",
+      "head_of_state_id": "char_cal_pres",
+      "head_of_government_id": "char_cal_pres",
+      "stability": 75.0,
+      "government_approval": 53.0,
+      "gdp_usd_billions": 318.0,
+      "inflation_pct": 3.6,
+      "unemployment_pct": 6.5,
+      "debt_to_gdp_pct": 62.0,
+      "detail_file": "countries/CALDERA.json"
+    }
+  },
+  "bilateral_relations": [
+    {
+      "country_a": "MONTALVO",
+      "country_b": "CALDERA",
+      "trust": 28,
+      "hostility": 26,
+      "status": "neutral",
+      "treaties": [
+        "Salina-Viana Customs Protocol"
+      ]
+    }
+  ],
+  "active_conflicts": [],
+  "scheduled_deadlines": [
+    {
+      "id": "dl_treaty_close",
+      "date": "2026-03-19",
+      "engine": "diplomacy-negotiations",
+      "title": "Final Plenary Session — Salina-Viana Energy & Tariff Accord",
+      "country_id": "MONTALVO",
+      "interrupt_skip": true,
+      "status": "pending"
+    }
+  ],
+  "global_indicators": {
+    "oil_usd_per_barrel": 78.0,
+    "global_growth_pct": 2.7,
+    "global_tension_index": 52.0,
+    "commodity_index": 102.0,
+    "climate_anomaly_c": 1.38
+  },
+  "divergence_log": [
+    {
+      "date": "2026-03-09",
+      "summary": "Ten-day treaty talks open in Port Viana.",
+      "classification": "divergent_sim"
+    }
+  ]
+}

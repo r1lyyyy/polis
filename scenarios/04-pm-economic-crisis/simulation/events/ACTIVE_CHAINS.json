@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "chains": [
+    {
+      "chain_id": "ch_gilt_squeeze",
+      "title": "Autumn Gilt and Inflation Squeeze",
+      "category": "economic_shock",
+      "status": "escalating",
+      "started_date": "2025-10-14",
+      "current_stage": 2,
+      "severity": 4,
+      "involved_countries": [
+        "UK"
+      ],
+      "prerequisites": [],
+      "next_escalation_date": "2025-10-29",
+      "events": [
+        {
+          "event_id": "ev_gilt_spike",
+          "date": "2025-10-14",
+          "summary": "Global crude jump and persistent services inflation drive UK borrowing costs higher.",
+          "origin": "causal",
+          "caused_by_event_id": null
+        }
+      ]
+    }
+  ]
+}

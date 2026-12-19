@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://polis.local/schemas/settings.schema.json",
+  "title": "Polis Simulation Settings",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "difficulty",
+    "realism_mode",
+    "cheat_mode",
+    "briefing_verbosity",
+    "anti_slop_enforcement",
+    "subagent_delegation",
+    "auto_backup_on_tick"
+  ],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "difficulty": { "type": "string", "enum": ["story", "standard", "hard", "ironman"] },
+    "realism_mode": { "type": "string", "enum": ["strict_historical", "grounded_realistic", "dramatic_accelerated", "sandbox"] },
+    "cheat_mode": { "type": "string", "enum": ["disabled", "enabled_notified", "unrestricted"] },
+    "briefing_verbosity": { "type": "string", "enum": ["terse", "standard", "detailed"] },
+    "anti_slop_enforcement": { "type": "string", "enum": ["strict", "warn", "off"] },
+    "subagent_delegation": { "type": "string", "enum": ["auto_when_available", "manual_only", "disabled"] },
+    "auto_backup_on_tick": { "type": "boolean" },
+    "god_mode": { "type": "boolean" },
+    "allow_history_rewrite": { "type": "boolean" }
+  }
+}

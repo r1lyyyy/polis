@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "from": "char_player",
+      "to": "char_hermann_muller",
+      "trust": 58,
+      "warmth": 48,
+      "leverage": 32
+    }
+  ]
+}

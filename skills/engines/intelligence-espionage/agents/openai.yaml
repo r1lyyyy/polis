@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intelligence & Espionage Engine"
+  short_description: "Run agencies, tradecraft, NATO intel grades and covert ops"
+  default_prompt: "Use $intelligence-espionage to run intelligence collection, covert operations, leaks, and attribution."

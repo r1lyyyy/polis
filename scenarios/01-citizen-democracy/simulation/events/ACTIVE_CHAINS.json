@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "chains": [
+    {
+      "chain_id": "ch_rail_2025",
+      "title": "Northern Rail Funding Dispute",
+      "category": "civil_unrest",
+      "status": "active",
+      "started_date": "2025-06-01",
+      "current_stage": 1,
+      "severity": 2,
+      "involved_countries": [
+        "UK"
+      ],
+      "prerequisites": [],
+      "next_escalation_date": "2025-06-11",
+      "events": [
+        {
+          "event_id": "ev_rail_review",
+          "date": "2025-06-01",
+          "summary": "Spending review rail cap rumor circulates among depot staff.",
+          "origin": "autonomous_actor",
+          "caused_by_event_id": null
+        }
+      ]
+    }
+  ]
+}

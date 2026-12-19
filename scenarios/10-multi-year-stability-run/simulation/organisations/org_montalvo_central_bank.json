@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "org_montalvo_central_bank",
+  "name": "Banco Central de Montalvo",
+  "actor_type": "government_department",
+  "country_id": "MONTALVO",
+  "leader_id": null,
+  "institutional_character": "Inflation-targeting central bank",
+  "short_term_objectives": [
+    "Hold policy rate steady as CPI nears 2.9%"
+  ],
+  "long_term_strategy": "Keep real yields stable through 2029 debt rollover",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_org_montalvo_central_bank_1",
+      "goal": "Hold policy rate steady as CPI nears 2.9%",
+      "status": "active",
+      "started_date": "2028-04-04",
+      "next_review_date": "2029-02-05"
+    }
+  ]
+}

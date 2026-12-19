@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://polis.local/schemas/world_state.schema.json",
+  "title": "Polis Canonical World State",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "campaign_id",
+    "campaign_name",
+    "scenario_type",
+    "start_date",
+    "current_date",
+    "tick_day",
+    "paused",
+    "player_character_id",
+    "focus_country_id",
+    "countries",
+    "bilateral_relations",
+    "active_conflicts",
+    "scheduled_deadlines",
+    "global_indicators",
+    "divergence_log"
+  ],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "campaign_id": { "type": "string", "minLength": 1 },
+    "campaign_name": { "type": "string", "minLength": 1 },
+    "scenario_type": {
+      "type": "string",
+      "enum": ["historical", "contemporary", "future", "fictional"]
+    },
+    "start_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "current_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+    "tick_day": { "type": "integer", "minimum": 0 },
+    "paused": { "type": "boolean" },
+    "time_speed": {
+      "type": "string",
+      "enum": ["scene", "daily", "weekly", "monthly"]
+    },
+    "player_character_id": { "type": "string", "minLength": 1 },
+    "focus_country_id": { "type": "string", "minLength": 2 },
+    "countries": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "regime_type",
+          "head_of_state_id",
+          "head_of_government_id",
+          "stability",
+          "government_approval",
+          "gdp_usd_billions",
+          "inflation_pct",
+          "unemployment_pct",
+          "debt_to_gdp_pct",
+          "detail_file"
+        ],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "regime_type": {
+            "type": "string",
+            "enum": [
+              "parliamentary_democracy",
+              "presidential_republic",
+              "semi_presidential_republic",
+              "constitutional_monarchy",
+              "absolute_monarchy",
+              "one_party_state",
+              "military_junta",
+              "hybrid_regime",
+              "theocracy",
+              "transitional_provisional",
+              "collapsed_state"
+            ]
+          },
+          "head_of_state_id": { "type": "string" },
+          "head_of_government_id": { "type": "string" },
+          "stability": { "type": "number", "minimum": 0, "maximum": 100 },
+          "government_approval": { "type": "number", "minimum": 0, "maximum": 100 },
+          "gdp_usd_billions": { "type": "number", "minimum": 0 },
+          "inflation_pct": { "type": "number" },
+          "unemployment_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+          "debt_to_gdp_pct": { "type": "number", "minimum": 0 },
+          "detail_file": { "type": "string" }
+        }
+      }
+    },
+    "bilateral_relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["country_a", "country_b", "trust", "hostility", "status"],
+        "properties": {
+          "country_a": { "type": "string" },
+          "country_b": { "type": "string" },
+          "trust": { "type": "number", "minimum": -100, "maximum": 100 },
+          "hostility": { "type": "number", "minimum": 0, "maximum": 100 },
+          "status": {
+            "type": "string",
+            "enum": ["allied", "friendly", "neutral", "strained", "sanctioned", "crisis", "war", "severed"]
+          },
+          "treaties": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "active_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["conflict_id", "name", "type", "start_date", "belligerents", "status"],
+        "properties": {
+          "conflict_id": { "type": "string" },
+          "name": { "type": "string" },
+          "type": { "type": "string", "enum": ["interstate_war", "civil_war", "insurgency", "border_skirmish", "coup", "intervention"] },
+          "start_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "belligerents": { "type": "array", "items": { "type": "string" }, "minItems": 2 },
+          "territorial_control": { "type": "object" },
+          "status": { "type": "string", "enum": ["active", "ceasefire", "armistice", "frozen", "resolved"] },
+          "casualties_total": { "type": "integer", "minimum": 0 },
+          "displaced_total": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "scheduled_deadlines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "date", "engine", "title", "interrupt_skip"],
+        "properties": {
+          "id": { "type": "string" },
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "engine": { "type": "string" },
+          "title": { "type": "string" },
+          "country_id": { "type": "string" },
+          "interrupt_skip": { "type": "boolean" },
+          "status": { "type": "string", "enum": ["pending", "resolved", "cancelled"] }
+        }
+      }
+    },
+    "global_indicators": {
+      "type": "object",
+      "required": ["oil_usd_per_barrel", "global_growth_pct", "global_tension_index"],
+      "properties": {
+        "oil_usd_per_barrel": { "type": "number", "minimum": 0 },
+        "global_growth_pct": { "type": "number" },
+        "global_tension_index": { "type": "number", "minimum": 0, "maximum": 100 },
+        "commodity_index": { "type": "number", "minimum": 0 },
+        "climate_anomaly_c": { "type": "number" }
+      }
+    },
+    "divergence_log": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "summary", "classification"],
+        "properties": {
+          "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "summary": { "type": "string" },
+          "classification": { "type": "string", "enum": ["historical_baseline", "divergent_sim", "future_projection", "cheat_rewrite"] },
+          "caused_by_event_id": { "type": "string" }
+        }
+      }
+    }
+  }
+}

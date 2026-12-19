@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "char_rudolf_hilferding",
+  "name": "Rudolf Hilferding",
+  "is_player": false,
+  "alive": true,
+  "birth_date": "1877-08-10",
+  "death_date": null,
+  "nationality": "German",
+  "current_location": {
+    "country_id": "DEU_WEIMAR",
+    "city": "Berlin"
+  },
+  "role": {
+    "category": "politician",
+    "title": "Finance Minister",
+    "institution_id": "party_spd",
+    "party_id": "party_spd",
+    "clearance_level": "cabinet"
+  },
+  "ideology": {
+    "summary": "Orthodox Marxist economist",
+    "economic_axis": -26,
+    "institutional_axis": 68
+  },
+  "personality": {
+    "traits": [
+      "pragmatic",
+      "stubborn",
+      "detail-oriented"
+    ],
+    "ambitions": [
+      "protect local livelihoods",
+      "build lasting credibility"
+    ],
+    "strengths": [
+      "budget literacy",
+      "calm under questioning"
+    ],
+    "weaknesses": [
+      "impatient with party committees"
+    ]
+  },
+  "voice_profile": {
+    "register": "plainspoken",
+    "cadence": "short practical sentences",
+    "verbal_habits": [
+      "cites concrete costs before slogans"
+    ]
+  },
+  "reputation": {
+    "public_recognition": 68,
+    "credibility": 64,
+    "integrity_perception": 66
+  },
+  "finances": {
+    "currency": "MVP",
+    "liquid_assets": 24000,
+    "annual_income": 46000,
+    "debts": 8000
+  },
+  "personal_circumstances": {
+    "family": [
+      "sister in regional transit"
+    ],
+    "obligations": [
+      "monthly mortgage"
+    ],
+    "stress_load": 38
+  },
+  "memory_log": []
+}

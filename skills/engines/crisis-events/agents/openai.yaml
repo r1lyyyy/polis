@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crisis & Events Engine"
+  short_description: "Drive multi-stage crisis chains, disasters and event pacing"
+  default_prompt: "Use $crisis-events to advance multi-stage crisis chains, evaluate triggers, and enforce event pacing."

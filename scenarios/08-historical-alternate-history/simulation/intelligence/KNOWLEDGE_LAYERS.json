@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact_crash_1929",
+      "created_date": "1929-10-29",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "New York equities collapsed on 29 October 1929, threatening short-term US loans financing German municipal and industrial debt.",
+      "publicly_known": true,
+      "classification": "public",
+      "source_event_id": "ev_black_tuesday",
+      "confidence": 1.0
+    },
+    {
+      "fact_id": "fact_palace_circle",
+      "created_date": "1929-10-29",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "Advisors near President Hindenburg are already drafting contingencies for a non-parliamentary cabinet backed by Article 48 if the Grand Coalition deadlocks.",
+      "publicly_known": false,
+      "classification": "top_secret",
+      "source_event_id": "ev_black_tuesday",
+      "confidence": 0.9
+    }
+  ],
+  "actor_knowledge": {
+    "org_reichsbank": [
+      "fact_crash_1929"
+    ]
+  },
+  "player_known_ids": [
+    "fact_crash_1929"
+  ],
+  "player_beliefs": [
+    {
+      "fact_id": "fact_crash_1929",
+      "acquired_date": "1929-10-29",
+      "channel": "Vossische Zeitung telegraph edition",
+      "player_confidence": "confirmed"
+    }
+  ]
+}

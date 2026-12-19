@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "from": "char_player",
+      "to": "char_pm_2034",
+      "trust": 70,
+      "warmth": 55,
+      "leverage": 48
+    }
+  ]
+}

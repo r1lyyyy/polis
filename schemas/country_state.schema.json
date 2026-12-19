@@ -1,0 +1,139 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://polis.local/schemas/country_state.schema.json",
+  "title": "Polis Country State",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "capital",
+    "population",
+    "regime_type",
+    "constitution",
+    "executive",
+    "legislature",
+    "economy",
+    "military",
+    "society",
+    "regions"
+  ],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "capital": { "type": "string" },
+    "population": { "type": "integer", "minimum": 1 },
+    "regime_type": { "type": "string" },
+    "constitution": {
+      "type": "object",
+      "required": ["type", "term_years", "judicial_independence", "emergency_powers_active"],
+      "properties": {
+        "type": { "type": "string" },
+        "term_years": { "type": "integer", "minimum": 0 },
+        "judicial_independence": { "type": "number", "minimum": 0, "maximum": 100 },
+        "emergency_powers_active": { "type": "boolean" },
+        "federal_structure": { "type": "string", "enum": ["unitary", "devolved", "federal", "confederal"] }
+      }
+    },
+    "executive": {
+      "type": "object",
+      "required": ["head_of_state_id", "head_of_government_id", "ruling_coalition_party_ids", "cabinet", "political_capital", "legitimacy"],
+      "properties": {
+        "head_of_state_id": { "type": "string" },
+        "head_of_government_id": { "type": "string" },
+        "ruling_coalition_party_ids": { "type": "array", "items": { "type": "string" } },
+        "cabinet": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["portfolio", "character_id", "party_id", "appointed_date"],
+            "properties": {
+              "portfolio": { "type": "string" },
+              "character_id": { "type": "string" },
+              "party_id": { "type": "string" },
+              "appointed_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+            }
+          }
+        },
+        "political_capital": { "type": "number", "minimum": 0, "maximum": 100 },
+        "legitimacy": { "type": "number", "minimum": 0, "maximum": 100 }
+      }
+    },
+    "legislature": {
+      "type": "object",
+      "required": ["name", "electoral_system", "total_seats", "majority_threshold", "next_election_date", "seats_by_party"],
+      "properties": {
+        "name": { "type": "string" },
+        "electoral_system": {
+          "type": "string",
+          "enum": ["fptp", "pr_dhondt", "pr_sainte_lague", "mmp", "irv_rcv", "two_round", "appointed", "none"]
+        },
+        "total_seats": { "type": "integer", "minimum": 0 },
+        "majority_threshold": { "type": "integer", "minimum": 0 },
+        "next_election_date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "seats_by_party": {
+          "type": "object",
+          "additionalProperties": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "economy": {
+      "type": "object",
+      "required": ["currency", "gdp_usd_billions", "gdp_growth_pct", "inflation_pct", "unemployment_pct", "policy_interest_rate_pct", "budget_revenue_billions", "budget_expenditure_billions", "debt_to_gdp_pct"],
+      "properties": {
+        "currency": { "type": "string" },
+        "gdp_usd_billions": { "type": "number", "minimum": 0 },
+        "gdp_growth_pct": { "type": "number" },
+        "inflation_pct": { "type": "number" },
+        "unemployment_pct": { "type": "number", "minimum": 0, "maximum": 100 },
+        "policy_interest_rate_pct": { "type": "number" },
+        "budget_revenue_billions": { "type": "number", "minimum": 0 },
+        "budget_expenditure_billions": { "type": "number", "minimum": 0 },
+        "debt_to_gdp_pct": { "type": "number", "minimum": 0 },
+        "gini_index": { "type": "number", "minimum": 0, "maximum": 100 },
+        "energy_import_dependency_pct": { "type": "number", "minimum": 0, "maximum": 100 }
+      }
+    },
+    "military": {
+      "type": "object",
+      "required": ["active_personnel", "reserve_personnel", "defense_budget_pct_gdp", "readiness", "nuclear_capable"],
+      "properties": {
+        "active_personnel": { "type": "integer", "minimum": 0 },
+        "reserve_personnel": { "type": "integer", "minimum": 0 },
+        "defense_budget_pct_gdp": { "type": "number", "minimum": 0, "maximum": 100 },
+        "readiness": { "type": "number", "minimum": 0, "maximum": 100 },
+        "nuclear_capable": { "type": "boolean" },
+        "doctrine": { "type": "string" },
+        "alliances": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "society": {
+      "type": "object",
+      "required": ["institutional_trust", "polarization", "unrest_level", "press_freedom", "corruption_index"],
+      "properties": {
+        "institutional_trust": { "type": "number", "minimum": 0, "maximum": 100 },
+        "polarization": { "type": "number", "minimum": 0, "maximum": 100 },
+        "unrest_level": { "type": "number", "minimum": 0, "maximum": 100 },
+        "press_freedom": { "type": "number", "minimum": 0, "maximum": 100 },
+        "corruption_index": { "type": "number", "minimum": 0, "maximum": 100 },
+        "active_protests": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "autonomy_level", "loyalty_to_center", "unrest"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "governor_id": { "type": "string" },
+          "autonomy_level": { "type": "number", "minimum": 0, "maximum": 100 },
+          "loyalty_to_center": { "type": "number", "minimum": 0, "maximum": 100 },
+          "unrest": { "type": "number", "minimum": 0, "maximum": 100 }
+        }
+      }
+    }
+  }
+}

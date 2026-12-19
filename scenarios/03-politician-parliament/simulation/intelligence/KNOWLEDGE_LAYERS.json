@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "facts": [
+    {
+      "fact_id": "fact_writ_moved",
+      "created_date": "2025-09-10",
+      "truth_status": "confirmed_truth",
+      "layer_1_truth": "Polling day for the Coventry South-West by-election is set for 16 October 2025.",
+      "publicly_known": true,
+      "classification": "public",
+      "source_event_id": "ev_byel_writ",
+      "confidence": 1.0
+    }
+  ],
+  "actor_knowledge": {
+    "party_libdem": [
+      "fact_writ_moved"
+    ]
+  },
+  "player_known_ids": [
+    "fact_writ_moved"
+  ],
+  "player_beliefs": [
+    {
+      "fact_id": "fact_writ_moved",
+      "acquired_date": "2025-09-10",
+      "channel": "House of Commons writ",
+      "player_confidence": "confirmed"
+    }
+  ]
+}

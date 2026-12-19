@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research & Factual Grounding"
+  short_description: "Verify historical and modern baselines with source provenance"
+  default_prompt: "Use $sim-research-grounding to verify real-world baseline facts and log citations in research/SOURCES.json."

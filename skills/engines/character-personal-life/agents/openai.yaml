@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character & Personal Life Engine"
+  short_description: "Model relationships, family, career, finances and NPC memory"
+  default_prompt: "Use $character-personal-life to resolve personal scenes, relationships, career progression, finances, and NPC voice continuity."

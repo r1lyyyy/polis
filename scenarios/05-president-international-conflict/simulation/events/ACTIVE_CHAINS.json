@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "chains": [
+    {
+      "chain_id": "ch_corvo_crisis",
+      "title": "Cape Corvo Maritime Escalation",
+      "category": "military_escalation",
+      "status": "escalating",
+      "started_date": "2026-02-03",
+      "current_stage": 2,
+      "severity": 4,
+      "involved_countries": [
+        "MONTALVO",
+        "CALDERA"
+      ],
+      "prerequisites": [],
+      "next_escalation_date": "2026-02-09",
+      "events": [
+        {
+          "event_id": "ev_corvo_incursion",
+          "date": "2026-02-03",
+          "summary": "Calderan corvettes shadow Montalvan patrol craft near buoy 14.",
+          "origin": "autonomous_actor",
+          "caused_by_event_id": null
+        }
+      ]
+    }
+  ]
+}

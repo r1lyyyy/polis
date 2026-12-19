@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "chains": [
+    {
+      "chain_id": "ch_grid_2034",
+      "title": "Spring Grid Margin & Compute Curtailment Dispute",
+      "category": "infrastructure_failure",
+      "status": "active",
+      "started_date": "2034-03-01",
+      "current_stage": 1,
+      "severity": 3,
+      "involved_countries": [
+        "UK",
+        "FRA"
+      ],
+      "prerequisites": [],
+      "next_escalation_date": "2034-03-25",
+      "events": [
+        {
+          "event_id": "ev_grid_2034",
+          "date": "2034-03-01",
+          "summary": "Extended North Sea high-pressure calm pushes wholesale peak prices up 31%.",
+          "origin": "stochastic",
+          "caused_by_event_id": null
+        }
+      ]
+    }
+  ]
+}

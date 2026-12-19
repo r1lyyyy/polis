@@ -1,0 +1,4 @@
+interface:
+  display_name: "Federal & Regional Politics Engine"
+  short_description: "Model governors, devolution, fiscal splits and separatism"
+  default_prompt: "Use $federal-regional-politics to resolve sub-national governance, fiscal federalism, legal non-compliance, and autonomy or separatism disputes."

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "from": "char_tomas_ferreira",
+      "to": "char_cal_pres",
+      "trust": -40,
+      "warmth": -30,
+      "leverage": 45
+    }
+  ]
+}

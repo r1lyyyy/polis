@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "outlets": [
+    {
+      "id": "out_bbc",
+      "name": "BBC News",
+      "country_id": "UK",
+      "medium": "state_broadcaster",
+      "ownership": "Public charter",
+      "editorial_stance": "institutional_balanced",
+      "credibility": 78,
+      "reach_pct": 64,
+      "beat_journalists": [
+        "Chris Mason"
+      ]
+    },
+    {
+      "id": "out_ft",
+      "name": "Financial Times",
+      "country_id": "UK",
+      "medium": "newspaper",
+      "ownership": "Nikkei Inc.",
+      "editorial_stance": "market_centrist",
+      "credibility": 86,
+      "reach_pct": 18,
+      "beat_journalists": [
+        "Harriet Agnew"
+      ]
+    },
+    {
+      "id": "out_guardian",
+      "name": "The Guardian",
+      "country_id": "UK",
+      "medium": "newspaper",
+      "ownership": "Scott Trust",
+      "editorial_stance": "centre_left",
+      "credibility": 74,
+      "reach_pct": 31,
+      "beat_journalists": [
+        "Pippa Crerar"
+      ]
+    },
+    {
+      "id": "out_telegraph",
+      "name": "The Daily Telegraph",
+      "country_id": "UK",
+      "medium": "newspaper",
+      "ownership": "Private consortium",
+      "editorial_stance": "centre_right",
+      "credibility": 69,
+      "reach_pct": 24,
+      "beat_journalists": [
+        "Ben Riley-Smith"
+      ]
+    }
+  ],
+  "platforms": [
+    {
+      "id": "plat_x",
+      "name": "X",
+      "reach_pct": 38,
+      "polarization_amplifier": 79,
+      "moderation_level": "minimal"
+    },
+    {
+      "id": "plat_whatsapp",
+      "name": "WhatsApp Channels",
+      "reach_pct": 62,
+      "polarization_amplifier": 44,
+      "moderation_level": "minimal"
+    }
+  ],
+  "active_stories": [
+    {
+      "story_id": "st_01",
+      "date": "2025-06-01",
+      "outlet_id": "out_ft",
+      "headline": "Treasury weighs northern rail capital deferrals before June spending review",
+      "framing": "Fiscal arithmetic and gilt market pricing",
+      "epistemic_accuracy": "verified_fact",
+      "underlying_event_id": "ev_rail_review",
+      "public_impact": 62
+    },
+    {
+      "story_id": "st_02",
+      "date": "2025-06-01",
+      "outlet_id": "out_telegraph",
+      "headline": "Commuters brace for another summer of timetable cuts",
+      "framing": "Taxpayer cost and ministerial accountability",
+      "epistemic_accuracy": "spun_interpretation",
+      "underlying_event_id": "ev_rail_review",
+      "public_impact": 58
+    }
+  ],
+  "public_narratives": [
+    {
+      "narrative_id": "nar_01",
+      "country_id": "UK",
+      "belief_summary": "Household utility and rail costs remain tighter than headline wage growth suggests.",
+      "belief_penetration_pct": 68,
+      "aligned_with_truth": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simulation Consistency QA Engine"
+  short_description: "Validate state invariants, dates, seats, budgets and links"
+  default_prompt: "Use $sim-consistency-qa to validate authoritative simulation state invariants before commit."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Society & Public Opinion Engine"
+  short_description: "Model demographics, social cleavages, public trust and unrest"
+  default_prompt: "Use $society-public-opinion to model social strata, demographics, polarization, protests, strikes, and civil unrest."

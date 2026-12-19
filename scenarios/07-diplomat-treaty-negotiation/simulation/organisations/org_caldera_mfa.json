@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "org_caldera_mfa",
+  "name": "Caldera Ministry of Trade and Foreign Affairs",
+  "actor_type": "foreign_government",
+  "country_id": "CALDERA",
+  "leader_id": "char_hector_salazar",
+  "institutional_character": "Disciplined bilateral treaty delegation",
+  "short_term_objectives": [
+    "Lower Montalvan citrus duties in exchange for LNG pipeline transit"
+  ],
+  "long_term_strategy": "Lock in 10-year gas transit fee ceiling",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_org_caldera_mfa_1",
+      "goal": "Lower Montalvan citrus duties in exchange for LNG pipeline transit",
+      "status": "active",
+      "started_date": "2026-03-09",
+      "next_review_date": "2026-03-14"
+    }
+  ]
+}

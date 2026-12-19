@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "campaign_id": "10-multi-year-stability-run",
+  "campaign_name": "Montalvo Three-Year Legislative Cycle (2026-2029)",
+  "scenario_type": "fictional",
+  "start_date": "2026-01-15",
+  "current_date": "2029-01-14",
+  "tick_day": 1095,
+  "paused": false,
+  "time_speed": "daily",
+  "player_character_id": "char_player",
+  "focus_country_id": "MONTALVO",
+  "countries": {
+    "MONTALVO": {
+      "id": "MONTALVO",
+      "name": "Republic of Montalvo",
+      "regime_type": "semi_presidential_republic",
+      "head_of_state_id": "char_tomas_ferreira",
+      "head_of_government_id": "char_carlos_brito",
+      "stability": 72.0,
+      "government_approval": 49.0,
+      "gdp_usd_billions": 262.4,
+      "inflation_pct": 2.9,
+      "unemployment_pct": 6.8,
+      "debt_to_gdp_pct": 87.2,
+      "detail_file": "countries/MONTALVO.json"
+    },
+    "CALDERA": {
+      "id": "CALDERA",
+      "name": "Republic of Caldera",
+      "regime_type": "presidential_republic",
+      "head_of_state_id": "char_cal_pres",
+      "head_of_government_id": "char_cal_pres",
+      "stability": 74.0,
+      "government_approval": 50.0,
+      "gdp_usd_billions": 318.0,
+      "inflation_pct": 3.6,
+      "unemployment_pct": 6.5,
+      "debt_to_gdp_pct": 62.0,
+      "detail_file": "countries/CALDERA.json"
+    }
+  },
+  "bilateral_relations": [
+    {
+      "country_a": "MONTALVO",
+      "country_b": "CALDERA",
+      "trust": 46,
+      "hostility": 14,
+      "status": "friendly",
+      "treaties": [
+        "Salina-Viana Transit Accord 2027"
+      ]
+    }
+  ],
+  "active_conflicts": [],
+  "scheduled_deadlines": [
+    {
+      "id": "dl_2029_budget",
+      "date": "2029-02-20",
+      "engine": "economy-finance",
+      "title": "2029 Annual Budget Second Reading",
+      "country_id": "MONTALVO",
+      "interrupt_skip": true,
+      "status": "pending"
+    }
+  ],
+  "global_indicators": {
+    "oil_usd_per_barrel": 73.4,
+    "global_growth_pct": 2.9,
+    "global_tension_index": 48.0,
+    "commodity_index": 100.8,
+    "climate_anomaly_c": 1.44
+  },
+  "divergence_log": [
+    {
+      "date": "2026-06-18",
+      "summary": "Dockworkers strike settled via three-year port modernization compact.",
+      "classification": "divergent_sim",
+      "caused_by_event_id": "ev_y1_port"
+    },
+    {
+      "date": "2027-04-11",
+      "summary": "Salina-Viana Transit Accord ratified 114-66.",
+      "classification": "divergent_sim",
+      "caused_by_event_id": "ev_y2_treaty"
+    },
+    {
+      "date": "2028-03-19",
+      "summary": "General election produces Labour Federation (78) + Highland Autonomy (14) coalition majority (92/180); Ines Delgado transitions cleanly to Opposition Leader.",
+      "classification": "divergent_sim",
+      "caused_by_event_id": "ev_y3_election"
+    }
+  ]
+}

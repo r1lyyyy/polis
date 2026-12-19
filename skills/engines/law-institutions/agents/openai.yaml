@@ -1,0 +1,4 @@
+interface:
+  display_name: "Law & Institutions Engine"
+  short_description: "Validate legality, courts, injunctions and treaty breaches"
+  default_prompt: "Use $law-institutions to audit constitutional legality, court review, and violation consequences."

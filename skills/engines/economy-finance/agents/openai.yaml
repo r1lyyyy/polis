@@ -1,0 +1,4 @@
+interface:
+  display_name: "Economy & Financial Engine"
+  short_description: "Model GDP, inflation, budgets, central banks, debt and markets"
+  default_prompt: "Use $economy-finance to evaluate macroeconomic indicators, budgets, debt sustainability, and market reactions."

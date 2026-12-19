@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "baseline_date": "2034-03-01",
+  "sources": [
+    {
+      "source_id": "src_proj_2034",
+      "title": "2034 North Sea Energy & Compute Scenario Projection (anchored from 2025 ONS/IMF baseline)",
+      "publisher": "Polis Projection Model",
+      "url": null,
+      "published_date": "2026-12-19",
+      "retrieved_date": "2026-12-19",
+      "confidence": "projection",
+      "claims_supported": [
+        "Assumes UK-EU grid interconnection deepened by 2031; assumes global warming anomaly ~1.62C; assumes AI datacenter demand reached ~14% of UK grid load."
+      ]
+    }
+  ],
+  "known_uncertainties": [
+    "All 2027-2034 political leadership, GDP, and grid shares are explicit scenario projections, not verified real-world outcomes."
+  ]
+}

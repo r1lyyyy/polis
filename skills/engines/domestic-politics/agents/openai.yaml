@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domestic Politics Engine"
+  short_description: "Model regimes, cabinets, parliaments, parties and approval"
+  default_prompt: "Use $domestic-politics to resolve cabinet, legislative, party faction, and domestic governance mechanics."

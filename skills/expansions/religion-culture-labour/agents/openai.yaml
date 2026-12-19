@@ -1,0 +1,4 @@
+interface:
+  display_name: "Religion, Culture & Labour Engine"
+  short_description: "Model unions, faith blocs, universities and public services"
+  default_prompt: "Use $religion-culture-labour to resolve trade union strikes, religious institutions, student movements, health and education strain, and cultural mobilization."

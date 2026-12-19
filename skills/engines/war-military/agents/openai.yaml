@@ -1,0 +1,4 @@
+interface:
+  display_name: "War & Military Engine"
+  short_description: "Model forces, fronts, logistics, coups, IHL and armistices"
+  default_prompt: "Use $war-military to resolve military readiness, active fronts, logistics, coups, and ceasefires."

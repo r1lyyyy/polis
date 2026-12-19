@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "id": "party_labour_federation",
+  "name": "Labour Federation",
+  "actor_type": "political_party",
+  "country_id": "MONTALVO",
+  "leader_id": "char_carlos_brito",
+  "institutional_character": "Ruling coalition senior partner",
+  "short_term_objectives": [
+    "Pass 2029 municipal water bond with Highland Autonomy votes"
+  ],
+  "long_term_strategy": "Consolidate governing coalition through 2032",
+  "resources": {
+    "budget_index": 64,
+    "influence_index": 70,
+    "organizational_cohesion": 68
+  },
+  "authority_scope": [
+    "policy_advocacy",
+    "public_statements"
+  ],
+  "active_initiatives": [
+    {
+      "id": "init_party_labour_federation_1",
+      "goal": "Pass 2029 municipal water bond with Highland Autonomy votes",
+      "status": "active",
+      "started_date": "2028-04-04",
+      "next_review_date": "2029-02-10"
+    }
+  ]
+}

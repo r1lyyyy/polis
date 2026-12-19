@@ -1,0 +1,4 @@
+interface:
+  display_name: "Energy, Climate & Resources Engine"
+  short_description: "Model grids, energy mix, critical minerals and climate loops"
+  default_prompt: "Use $energy-climate-resources to resolve power grid reliability, energy chokepoints, resource economics, climate shocks, and carbon policy backlash."

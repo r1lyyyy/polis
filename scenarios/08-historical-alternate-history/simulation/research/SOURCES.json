@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "baseline_date": "1929-10-29",
+  "sources": [
+    {
+      "source_id": "src_weimar_1928",
+      "title": "Reichstagswahl vom 20. Mai 1928 — Official Seat Distribution",
+      "publisher": "Historical Reichstag Archive / Weimar Constitutional Record",
+      "url": null,
+      "published_date": "1928-05-20",
+      "retrieved_date": "2026-12-19",
+      "confidence": "high",
+      "claims_supported": [
+        "491 Reichstag seats: SPD 153, DNVP 73, Zentrum 61, KPD 54, DVP 45, DDP 25, WP 23, BVP 17, NSDAP 12, Others 28; Chancellor Hermann Müller (SPD) Grand Coalition; President Paul von Hindenburg"
+      ]
+    }
+  ],
+  "known_uncertainties": [
+    "Daily Reichsmark liquidity and municipal unemployment figures varied across Prussian and Bavarian districts in late October 1929; figures reflect late-1929 annualized baseline estimates prior to the 1930-1932 collapse."
+  ]
+}
