@@ -1,4 +1,22 @@
-# Polis — Political & Geopolitical Roleplaying Simulation Skill Ecosystem
+<!-- markdownlint-disable MD033 MD041 -->
+
+<a href="https://r1lyyyy.github.io/polis/">
+  <picture>
+    <source media="(max-width: 600px)" srcset="docs/assets/polis-banner-mobile.jpg">
+    <img src="docs/assets/polis-banner-desktop.jpg" width="100%" alt="Polis — Political and Geopolitical Roleplaying Simulation Skills. 30 modular Agent Skills, persistent living world.">
+  </picture>
+</a>
+
+<p align="center">
+  <a href="https://r1lyyyy.github.io/polis/"><img src="https://img.shields.io/badge/Live_Site-r1lyyyy.github.io%2Fpolis-1C5D4A?style=flat-square" alt="Live GitHub Pages Site"></a>
+  <a href="https://github.com/r1lyyyy/polis/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/r1lyyyy/polis/ci.yml?branch=main&style=flat-square&label=CI&color=1C5D4A" alt="CI Status"></a>
+  <a href="skills/README.md"><img src="https://img.shields.io/badge/Skills-29_%2B_Polis_Router-132238?style=flat-square" alt="29 specialized skills plus Polis master router"></a>
+  <a href="scenarios/README.md"><img src="https://img.shields.io/badge/Scenarios-10_Runnable_Saves-C79A3B?style=flat-square" alt="10 Runnable Scenarios"></a>
+  <a href="docs/SKILL-FORMAT.md"><img src="https://img.shields.io/badge/Format-Agent_Skills-132238?style=flat-square" alt="Agent Skills Open Standard"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-A62639?style=flat-square" alt="Apache-2.0 License"></a>
+</p>
+
+# Polis — Political & Geopolitical Roleplaying Simulation Skills
 
 **Turn any LLM into a persistent, living political and geopolitical roleplaying simulator.**
 
@@ -6,17 +24,18 @@ Create any character—from an ordinary citizen or investigative journalist to a
 
 **Core design principle:** *The user controls their character. The simulation controls the world.*
 
-Polis adapts the portable [Agent Skills](https://agentskills.io/specification) architecture—modular skills, progressive disclosure, a central router, strict offline validation, deterministic Python helpers, and trigger evals—to deliver **29 specialized skills + 1 master router** sharing one canonical persistent world state on disk.
+Polis adapts the portable [Agent Skills](https://agentskills.io/specification) architecture—modular skills, progressive disclosure, a central router, strict offline validation, deterministic Python helpers, and trigger evals—to deliver **29 specialized skills + 1 master `polis` router** sharing one canonical persistent world state on disk.
 
-[Live GitHub Page](https://r1lyyyy.github.io/polis/) · [Quick Start](#quick-start) · [How It Works](#how-it-works) · [Command Interface](#command-interface) · [Skill Catalog](#skill-catalog) · [Architecture](ARCHITECTURE.md) · [Scenarios](scenarios/README.md) · [Roadmap](ROADMAP.md)
+[Live Interactive Site](https://r1lyyyy.github.io/polis/) · [Quick Start](#quick-start) · [Living World](#an-autonomous-living-world) · [Epistemic Layers](#five-epistemic-layers) · [Command Interface](#command-interface) · [Skill Catalog](#skill-catalog) · [Architecture](ARCHITECTURE.md) · [Scenarios](scenarios/README.md)
 
 ---
 
 ## Quick Start
 
-Install the router and all 29 skills into your agent's skills directory (see [`docs/INSTALLATION.md`](docs/INSTALLATION.md) for Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Copilot, Kiro, Windsurf, Cline, and chat-only play):
+Install the `polis` router and all 29 skills into your agent's skills directory (see [`docs/INSTALLATION.md`](docs/INSTALLATION.md) for Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Copilot, Kiro, Windsurf, Cline, and chat-only play):
 
 ```bash
+git clone https://github.com/r1lyyyy/polis.git && cd polis
 mkdir -p .agents/skills
 cp -R polis .agents/skills/
 find skills -name SKILL.md -type f -exec dirname {} \; | while read -r d; do
@@ -34,18 +53,50 @@ Then start a conversation:
 
 > Start a new Polis campaign. I want to play an ordinary railway union clerk in Manchester in June 2025. Standard difficulty, grounded realistic mode, cheats disabled.
 
-Or start from one of the 10 prebuilt runnable scenarios under [`scenarios/`](scenarios/README.md)!
+Or explore the interactive parliamentary hemicycle, five-layer epistemic desk, and live Anti-AI-Slop scanner at **[r1lyyyy.github.io/polis](https://r1lyyyy.github.io/polis/)**.
 
 ---
 
-## How It Works
+## An Autonomous Living World
 
-1. **Authoritative Resolution Pipeline:** Every action follows `Actor Decision → Engine Validation → Simulation State Update → QA/Anti-Slop & Atomic Persist → Epistemic User Presentation`. Illegal actions can still be attempted, but `law-institutions` logs the violation and triggers courts, media, opposition, and foreign backlash.
-2. **Five Epistemic Layers:** Objective truth (`Layer 1`), public record (`Layer 2`), private actor knowledge (`Layer 3`), media framing & public belief (`Layer 4`), and player knowledge (`Layer 5`) are strictly separated in `simulation/intelligence/KNOWLEDGE_LAYERS.json` and `simulation/media/MEDIA_ECOSYSTEM.json`. No actor—including the player—is omniscient.
-3. **10-Step Daily Tick:** One in-game day is the atomic simulation unit. Multi-day skips (`advance 7 days`, `skip 30`, `skip to 2027-01-01`) process intervening chunks via `tick_planner.py` and stop automatically on elections, budget votes, wars, or major crises rather than fabricating retrospective summaries.
-4. **Mandatory Anti-AI-Slop Gate:** `sim-anti-slop` screens generated names, parties, organisations, news outlets, headlines, dialogue, and narrative cadence against researched banned-name and banned-phrase databases (`check_slop.py`), honoring explicit real-world historical exceptions.
-5. **Auditable Cheats & Sandbox Mode:** `sim-cheats-sandbox` supports `disabled`, `enabled_notified`, and `unrestricted` modes with pre-mutation snapshots in `simulation/cheats/AUDIT_LOG.json` and clean `undo cheat` rollback—never silently rewriting history.
-6. **Persistent Disk State:** Everything lives in `simulation/` with atomic `.tmp` → `.bak` → rename saves (`sim_store.py`), named backup slots, corruption recovery, schema migrations, and zero reliance on chat scrollback.
+<p align="center">
+  <img src="docs/assets/living-world-showcase.jpg" width="100%" alt="Isometric architectural cutaway of Polis's four interconnected statecraft spheres: parliamentary chamber, diplomatic treaty room, central bank treasury hall, and editorial newsroom">
+</p>
+
+Governments, political parties, central banks, foreign ministries, militaries, unions, corporations, and newsrooms pursue independent short- and long-term agendas on every in-game day—whether or not your character interacts with them.
+
+- **10-Step Daily Simulation Tick:** One in-game day is the atomic unit. Multi-day skips (`advance 7 days`, `skip 30`, `skip to 2027-01-01`) run deterministic chunks via `tick_planner.py` and stop automatically on elections, budget votes, wars, or major crises rather than fabricating retrospective summaries.
+- **Deterministic Math & Validation:** Zero-dependency Python 3.10+ helpers run D'Hondt, Sainte-Laguë, FPTP, MMP, IRV, and two-round seat allocation (`seat_allocator.py`), fiscal debt-to-GDP trajectories (`fiscal_check.py`), atomic `.tmp`/`.bak` saves (`sim_store.py`), and cross-engine invariant verification (`check_sim_state.py`).
+- **Mandatory Anti-AI-Slop Gate:** `sim-anti-slop` screens generated names, parties, organisations, news outlets, headlines, dialogue, and narrative cadence against researched banned-name and banned-phrase databases (`check_slop.py`), honoring explicit real-world historical exceptions.
+- **Auditable Cheats & Sandbox Mode:** `sim-cheats-sandbox` supports `disabled`, `enabled_notified`, and `unrestricted` modes with pre-mutation snapshots in `simulation/cheats/AUDIT_LOG.json` and clean `undo cheat` rollback—never silently rewriting history.
+
+---
+
+## Authoritative Turn Pipeline & Architecture
+
+<p align="center">
+  <img src="docs/assets/architecture-diagram.svg" width="100%" alt="Polis five-stage authoritative turn pipeline and four-layer non-circular skill ecosystem diagram">
+</p>
+
+No proposed move becomes canonical world truth simply because it was narrated. Every action flows through **Actor Decision → Engine Validation → State Mutation → QA/Anti-Slop & Atomic Save → Epistemic Presentation**. Illegal decrees, coups, or rigged counts can still be attempted, but `law-institutions` logs the violation and triggers judicial, political, media, and diplomatic fallout. See [`ARCHITECTURE.md`](ARCHITECTURE.md) for the complete specification.
+
+---
+
+## Five Epistemic Layers
+
+<p align="center">
+  <img src="docs/assets/epistemic-layers-showcase.jpg" width="100%" alt="Isometric architectural tiers illustrating Polis's five separated epistemic knowledge layers from hidden objective truth up to the player character's desk">
+</p>
+
+Polis strictly separates **what actually happened**, **what is publicly recorded**, **what individual agencies or ministers know privately**, **how competing outlets report it**, and **what your character actually knows** (`simulation/intelligence/KNOWLEDGE_LAYERS.json` and `simulation/media/MEDIA_ECOSYSTEM.json`):
+
+| Layer | Authority | Who Sees It |
+|---|---|---|
+| **1. Objective Simulation Truth** | `WORLD_STATE.json`, `KNOWLEDGE_LAYERS.json` | Simulation engine only (hidden until discovered) |
+| **2. Publicly Available Record** | `timeline/CHRONICLE.md`, statutes, gazettes | All citizens and institutions |
+| **3. Private Actor Knowledge** | `actor_knowledge[actor_id]` | Only cleared ministries, agencies, or participants |
+| **4. Media Framing & Public Belief** | `media/MEDIA_ECOSYSTEM.json` | Shaped by ownership, editorial slant, press freedom, and leaks |
+| **5. User Character Knowledge** | `CHARACTER.md`, `player_known_ids` | Strict narrative ceiling for what the player is told |
 
 ---
 
@@ -63,7 +114,7 @@ Commands work in natural language or concise shorthand (full aliases and permiss
 
 ## Skill Catalog
 
-**29 skills + master [`polis`](polis/SKILL.md) router** across 3 categories:
+**29 skills + master [`polis`](polis/SKILL.md) router** across 3 categories (browse all playbooks interactively at [r1lyyyy.github.io/polis/#skills](https://r1lyyyy.github.io/polis/#skills)):
 
 ### Runtime — 8 ([`skills/runtime/`](skills/runtime/README.md))
 
@@ -120,9 +171,9 @@ schemas/       10 Draft 2020-12 JSON Schemas defining authoritative simulation s
 templates/     SKILL.template.md and complete starter templates/simulation/ tree
 research/      Genre mechanics analysis, Anti-AI-Slop methodology, verified baselines
 scenarios/     10 complete runnable scenarios covering all test archetypes (incl. 3-year run)
-scripts/       validate-skills.py, run-trigger-evals.py, and unified sim_cli.py
-evals/         Offline trigger eval suite (125+ prompts) and 10-scenario evaluation rubric
-docs/          SKILL-FORMAT.md, INSTALLATION.md, COMPATIBILITY.md, VERSION-SUPPORT.md
+scripts/       validate-skills.py, run-trigger-evals.py, generate-site.py, check-site.py, sim_cli.py
+evals/         Offline trigger eval suite (130 prompts) and 10-scenario evaluation rubric
+docs/          SKILL-FORMAT.md, INSTALLATION.md, COMPATIBILITY.md, VERSION-SUPPORT.md, assets/
 tests/         Comprehensive Python unittest suite (zero external dependencies)
 ```
 
@@ -133,7 +184,7 @@ tests/         Comprehensive Python unittest suite (zero external dependencies)
 All tooling uses **Python 3.10+ standard library only** (zero `pip` dependencies, works offline):
 
 ```bash
-# Validate every SKILL.md, link, JSON asset, router table, and marketplace bundle
+# Validate every SKILL.md, link, JSON asset, routing table, and marketplace bundle
 python3 scripts/validate-skills.py --strict
 
 # Validate trigger eval coverage (every skill has >=3 should + >=1 near-miss prompts)
@@ -141,6 +192,10 @@ python3 scripts/run-trigger-evals.py --check
 
 # Run full automated test & 10-scenario regression suite
 python3 -m unittest discover -s tests -v
+
+# Build and check the static GitHub Pages showcase site locally
+python3 scripts/generate-site.py --clean
+python3 scripts/check-site.py _site
 
 # Use the unified simulation runtime CLI
 python3 scripts/sim_cli.py status scenarios/01-citizen-democracy/simulation

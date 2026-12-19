@@ -333,7 +333,7 @@ def render_shell(
     inline_json_script: str = "",
 ) -> str:
     canonical = base_url.rstrip("/") + ("/" if canonical_path == "" else f"/{canonical_path.strip('/')}/")
-    og_image = f"{base_url.rstrip('/')}/assets/chamber-hero.jpg"
+    og_image = f"{base_url.rstrip('/')}/assets/og-banner.jpg"
 
     def nav_attr(key: str) -> str:
         return ' aria-current="page"' if active_nav == key else ""
@@ -592,6 +592,18 @@ def build_home_body(
             when physically possible, but they log statutory violations and trigger judicial, media, and diplomatic fallout.
           </p>
         </div>
+
+        <div class="editorial-gallery">
+          <figure class="editorial-plate">
+            <img src="assets/living-world-showcase.jpg" alt="Architectural cutaway of parliament, treaty chamber, central bank treasury, and editorial newsroom">
+            <figcaption>Four autonomous institutional spheres—parliament, diplomacy, treasury, and press—advance every day regardless of player involvement.</figcaption>
+          </figure>
+          <figure class="editorial-plate editorial-plate-dark">
+            <img src="assets/epistemic-layers-showcase.jpg" alt="Five stacked architectural tiers illustrating Polis's separated epistemic layers from ground truth up to player vantage">
+            <figcaption>Five separated epistemic tiers ensure objective truth, private intelligence, media spin, and player awareness never collapse into omniscience.</figcaption>
+          </figure>
+        </div>
+
         <ol class="tick-grid">
 {tick_html}
         </ol>
@@ -847,6 +859,13 @@ def build_doc_page(slug: str, nav_key: str, title: str, lead: str, src_path: Pat
         return f"{REPO_URL}/blob/main/{href.lstrip('./')}"
 
     rendered = md.markdown_to_html(src_path.read_text(encoding="utf-8"), link_rewriter=rewrite_link, drop_h1=True)
+    diagram_block = (
+        '<figure class="arch-diagram-plate">'
+        f'<img src="{rel_root}assets/architecture-diagram.svg" alt="Polis five-stage authoritative turn pipeline and four-layer skill architecture">'
+        "</figure>\n"
+        if slug == "architecture"
+        else ""
+    )
     body = f"""    <section class="doc-hero">
       <div class="wrap">
         <div class="breadcrumb"><a href="{rel_root}">Polis</a> / {html.escape(title)}</div>
@@ -856,7 +875,7 @@ def build_doc_page(slug: str, nav_key: str, title: str, lead: str, src_path: Pat
     </section>
     <div class="wrap doc-layout">
       <article class="prose">
-{rendered}
+{diagram_block}{rendered}
       </article>
       <aside class="doc-aside">
         <h2>Document source</h2>
@@ -899,6 +918,10 @@ def generate_site(out_dir: Path, base_url: str, clean: bool) -> dict[str, Any]:
     shutil.copy2(SITE_SRC / "app.js", assets_out / "app.js")
     shutil.copy2(SITE_SRC / "favicon.svg", assets_out / "favicon.svg")
     shutil.copy2(SITE_SRC / "art" / "chamber-hero.jpg", assets_out / "chamber-hero.jpg")
+    shutil.copy2(SITE_SRC / "art" / "og-banner.jpg", assets_out / "og-banner.jpg")
+    shutil.copy2(SITE_SRC / "art" / "living-world-showcase.jpg", assets_out / "living-world-showcase.jpg")
+    shutil.copy2(SITE_SRC / "art" / "epistemic-layers-showcase.jpg", assets_out / "epistemic-layers-showcase.jpg")
+    shutil.copy2(SITE_SRC / "art" / "architecture-diagram.svg", assets_out / "architecture-diagram.svg")
 
     skills = collect_skills()
     scenarios = collect_scenarios()

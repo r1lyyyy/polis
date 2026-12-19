@@ -610,6 +610,54 @@ img {
   font-size: 0.92rem;
 }
 
+/* ---------------- Editorial Visual Plates ---------------- */
+
+.editorial-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.editorial-plate {
+  margin: 0;
+  background: var(--stone);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.editorial-plate img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.editorial-plate figcaption {
+  padding: 0.9rem 1.1rem;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  border-top: 1px solid var(--rule);
+}
+
+.editorial-plate-dark {
+  background: var(--chamber);
+  border-color: var(--chamber-mid);
+}
+
+.editorial-plate-dark figcaption {
+  color: var(--chamber-muted);
+  border-top-color: var(--chamber-rule);
+}
+
+.arch-diagram-plate {
+  margin: 0 0 1.85rem;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
 /* ---------------- 10-Step Daily Tick Sequence ---------------- */
 
 .tick-grid {
@@ -1163,6 +1211,7 @@ tbody tr:last-child td {
   .desk-grid,
   .slop-grid,
   .tick-grid,
+  .editorial-gallery,
   .doc-layout {
     grid-template-columns: minmax(0, 1fr);
   }

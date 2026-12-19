@@ -31,7 +31,21 @@ def check_site(site_dir: Path, base_url: str | None = None) -> list[str]:
         if not (site_dir / "scenarios" / slug / "index.html").is_file():
             errors.append(f"Missing generated scenario page: scenarios/{slug}/index.html")
 
-    for req in ("architecture/index.html", "commands/index.html", "assets/styles.css", "assets/app.js", "assets/favicon.svg", "assets/chamber-hero.jpg", "sitemap.xml", "robots.txt", ".nojekyll"):
+    for req in (
+        "architecture/index.html",
+        "commands/index.html",
+        "assets/styles.css",
+        "assets/app.js",
+        "assets/favicon.svg",
+        "assets/chamber-hero.jpg",
+        "assets/og-banner.jpg",
+        "assets/living-world-showcase.jpg",
+        "assets/epistemic-layers-showcase.jpg",
+        "assets/architecture-diagram.svg",
+        "sitemap.xml",
+        "robots.txt",
+        ".nojekyll",
+    ):
         if not (site_dir / req).is_file():
             errors.append(f"Missing required site file: {req}")
 
