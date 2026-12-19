@@ -32,15 +32,18 @@ Polis adapts the portable [Agent Skills](https://agentskills.io/specification) a
 
 ## Quick Start
 
-Install the `polis` router and all 29 skills into your agent's skills directory (see [`docs/INSTALLATION.md`](docs/INSTALLATION.md) for Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Copilot, Kiro, Windsurf, Cline, and chat-only play):
+Install the `polis` router and all 29 skills in one command (works across Claude Code, Codex, Cursor, Gemini CLI, Antigravity, Copilot, and [other supported agents](docs/COMPATIBILITY.md)):
+
+```bash
+npx skills add r1lyyyy/polis -y
+```
+
+Or install manually without Node.js (see [`docs/INSTALLATION.md`](docs/INSTALLATION.md) for per-agent paths, Claude Code plugin bundles, and chat-only play):
 
 ```bash
 git clone https://github.com/r1lyyyy/polis.git && cd polis
-mkdir -p .agents/skills
-cp -R polis .agents/skills/
-find skills -name SKILL.md -type f -exec dirname {} \; | while read -r d; do
-  cp -R "$d" .agents/skills/
-done
+mkdir -p .agents/skills && cp -R polis .agents/skills/
+find skills -name SKILL.md -type f -exec dirname {} \; | xargs -I{} cp -R {} .agents/skills/
 ```
 
 Add the router boot line to `AGENTS.md` (already provided in [`AGENTS.md`](AGENTS.md); use `CLAUDE.md` for Claude Code or `GEMINI.md` for Gemini CLI):

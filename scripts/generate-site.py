@@ -408,15 +408,11 @@ def build_home_body(
     names_count: int,
     phrases_count: int,
 ) -> str:
+    install_npx = f"npx skills add {REPO_SLUG} -y"
     install_shell = (
         f"git clone {REPO_URL}.git && cd polis\n"
         "mkdir -p .agents/skills && cp -R polis .agents/skills/\n"
         "find skills -name SKILL.md -exec dirname {} \\; | xargs -I{} cp -R {} .agents/skills/"
-    )
-    install_claude = (
-        f"git clone {REPO_URL}.git && cd polis\n"
-        "mkdir -p .claude/skills && cp -R polis .claude/skills/\n"
-        "find skills -name SKILL.md -exec dirname {} \\; | xargs -I{} cp -R {} .claude/skills/"
     )
     install_agents_md = (
         "For any political or geopolitical roleplaying simulation task, "
@@ -501,13 +497,13 @@ def build_home_body(
 
           <div class="install-box">
             <div class="install-tabs" role="tablist" aria-label="Installation targets">
-              <button type="button" class="install-tab active" role="tab" aria-selected="true" data-cmd="{html.escape(install_shell)}">Antigravity, Codex &amp; Cursor</button>
-              <button type="button" class="install-tab" role="tab" aria-selected="false" data-cmd="{html.escape(install_claude)}">Claude Code</button>
+              <button type="button" class="install-tab active" role="tab" aria-selected="true" data-cmd="{html.escape(install_npx)}">npx (all agents)</button>
+              <button type="button" class="install-tab" role="tab" aria-selected="false" data-cmd="{html.escape(install_shell)}">Manual copy</button>
               <button type="button" class="install-tab" role="tab" aria-selected="false" data-cmd="{html.escape(install_agents_md)}">AGENTS.md line</button>
               <button type="button" class="install-tab" role="tab" aria-selected="false" data-cmd="{html.escape(install_cli)}">Initialize save</button>
             </div>
             <div class="install-cmd-row">
-              <pre class="install-cmd" id="install-cmd">{html.escape(install_shell)}</pre>
+              <pre class="install-cmd" id="install-cmd">{html.escape(install_npx)}</pre>
               <button type="button" class="copy-btn" id="copy-install-btn">Copy command</button>
             </div>
           </div>

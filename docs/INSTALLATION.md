@@ -2,7 +2,23 @@
 
 Polis follows the portable [Agent Skills](https://agentskills.io/specification) format. Every skill is a self-contained folder with a `SKILL.md` file (plus optional `references/`, `scripts/`, `assets/`, and `agents/openai.yaml`), so the same tree installs cleanly across Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub Copilot, Antigravity, Kiro, Windsurf, Cline, and OpenCode.
 
-## 1. Install into a Project or Global Skills Folder
+## 1. Install in One Command (`npx`)
+
+Run this in your project folder to auto-detect your coding agent(s) and install the `polis` master router plus all 29 skills:
+
+```bash
+npx skills add r1lyyyy/polis -y
+```
+
+Preview or target one skill or agent without `-y`:
+
+```bash
+npx skills add r1lyyyy/polis --list
+npx skills add r1lyyyy/polis --skill media-information
+npx skills add r1lyyyy/polis -a cursor
+```
+
+## 2. Manual Copy (No Node.js Required)
 
 Because every skill name is globally unique (`polis` + 29 specialized skills), flattening them into a single skills folder is safe.
 
